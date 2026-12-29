@@ -75,16 +75,17 @@ dialog::backdrop{background:#080c09d8;backdrop-filter:blur(5px)}
 #quiz .prompt img{border-color:transparent}
 .item-card:hover:not(:disabled),.item-card:focus-visible{transform:none}
 @media (hover:hover) and (pointer:fine){
-  body{cursor:url("runner-cursor.svg") 3 2,default}
-  a,button:not(:disabled),summary,select{cursor:url("runner-cursor.svg") 3 2,pointer}
+  body{cursor:url("runner-cursor.svg") 4 3,default}
+  a,button:not(:disabled),summary,select{cursor:pointer}
 }
 @media (hover:hover) and (pointer:fine) and (prefers-reduced-motion:no-preference){
-  .item-card:hover .item-art img,
-  #item-art:hover img,
-  #quiz .artwork:hover img{animation:item-examine 2.7s ease-in-out infinite}
-}
-@keyframes item-examine{
-  0%,100%{transform:perspective(500px) translateY(0) rotateY(0) rotateZ(0) scale(1)}
-  24%{transform:perspective(500px) translateY(-4px) rotateY(-19deg) rotateZ(-2deg) scale(1.05)}
-  68%{transform:perspective(500px) translateY(-2px) rotateY(16deg) rotateZ(1deg) scale(1.04)}
+  .item-art img,#quiz .artwork img{
+    pointer-events:none;
+    transform:perspective(420px) rotateX(var(--tilt-x,0deg)) rotateY(var(--tilt-y,0deg));
+    transition:transform 180ms ease-out;
+  }
+  .item-tilting .item-art img,#item-art.item-tilting img,#quiz .artwork.item-tilting img{
+    transform:perspective(420px) rotateX(var(--tilt-x)) rotateY(var(--tilt-y)) scale(1.05);
+    transition-duration:90ms;
+  }
 }
