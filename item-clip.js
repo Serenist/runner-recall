@@ -5,6 +5,51 @@
     ["Thief",[94,217]], ["Triage",[308,217]], ["Assassin",[522,217]], ["Sentinel",[736,217]],
     ["Bishop",[94,324]]
   ]);
+  // Three planes meet at (42,19) on the vault sprite. Their depth slopes
+  // agree along the shared edges, keeping the lettering on a rigid face.
+  const coreFaces = [
+    [new Path2D("M10 12 L38 0 L40 2 V5 L61 11 L70 8 L72 9 L42 19.6 Z"), 0, 2.8],
+    [new Path2D("M10 12 L42.4 19 V60 L10 51 V38 L0 35 V22 L10 18 Z"), .6825, -.32],
+    [new Path2D("M42 19 L72 9 V22 L82 25 V39 L72 43 V48 L43 60 H42 Z"), -1.04, -.32]
+  ];
+  window.createCoreView = img => {
+    const [sourceX,sourceY] = cores.get(img.dataset.core);
+    const canvas = document.createElement("canvas");
+    const ctx = canvas.getContext("2d");
+    if (!ctx) return null;
+    const scale = Number(img.style.scale) || 1;
+    const size = 100*scale;
+    canvas.width = canvas.height = Math.ceil(size*2);
+    canvas.setAttribute("aria-hidden","true");
+    canvas.style.cssText = `position:absolute;pointer-events:none;width:${size}px;height:${size}px;
+      left:${img.offsetLeft+(img.offsetWidth-size)/2}px;top:${img.offsetTop+(img.offsetHeight-size)/2}px`;
+    img.after(canvas);
+    img.style.visibility = "hidden";
+    return {
+      draw(x,y) {
+        const yaw = x*.135, pitch = y*.092;
+        const cy=Math.cos(yaw), sy=Math.sin(yaw), cp=Math.cos(pitch), sp=Math.sin(pitch);
+        const unit = canvas.width/100;
+        ctx.resetTransform();
+        ctx.clearRect(0,0,canvas.width,canvas.height);
+        for (const [face,du,dv] of coreFaces) {
+          // Orthographic projection after yaw and pitch about the core center.
+          const z = 28-42*du-19*dv;
+          ctx.save();
+          ctx.scale(unit,unit);
+          ctx.transform(cy+sy*du, sp*(cy*du-sy), sy*dv, cp+sp*cy*dv,
+            50-41*cy+sy*z, 50-30*cp+sp*(cy*z+41*sy));
+          ctx.clip(face);
+          ctx.drawImage(img,sourceX,sourceY,82,60,0,0,82,60);
+          ctx.restore();
+        }
+      },
+      remove() {
+        canvas.remove();
+        img.style.removeProperty("visibility");
+      }
+    };
+  };
   function frameCore(img) {
     const [x,y] = cores.get(img.dataset.core);
     const left = Math.round((img.offsetWidth-82)/2);

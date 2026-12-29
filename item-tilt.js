@@ -5,7 +5,16 @@
 
   // The recorded V99 pivots near the stock. In a 212 px slot its muzzle
   // travels about 6 px in either direction, while the stock barely moves.
-  function pose({img, weapon, width, height, zoom}, x, y) {
+  function pose(state, x, y) {
+    const {img, weapon, width, height, zoom} = state;
+    if (img.dataset.core && img.complete && img.naturalWidth) {
+      state.core ??= window.createCoreView(img);
+      if (state.core) {
+        img.style.removeProperty("transform");
+        state.core.draw(x,y);
+        return;
+      }
+    }
     if (weapon) {
       const pivot = width * .32;
       // Preserve horizontal yaw. Apply vertical motion as a rigid rotation
@@ -26,6 +35,7 @@
   }
 
   function clear(state) {
+    state.core?.remove();
     state.img.style.removeProperty("transform");
     moving.delete(state.tile);
     if (active === state) active = null;
@@ -95,8 +105,8 @@
     active.width = Math.min(img.offsetWidth-14,
       (img.offsetHeight-14)*(img.naturalWidth/img.naturalHeight || 1));
     active.tx = clamp(2*(event.clientX-bounds.left)/bounds.width-1);
-    // Let the player sweep the full pitch range across the artwork itself.
-    const area = active.weapon ? img.parentElement.getBoundingClientRect() : bounds;
+    // Use the art area for the full pitch range, independent of label height.
+    const area = active.weapon || img.dataset.core ? img.parentElement.getBoundingClientRect() : bounds;
     active.ty = clamp(2*(event.clientY-area.top)/area.height-1);
     moving.set(tile,active);
     start();
