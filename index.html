@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="Browse Marathon gear, salvage, valuables, and more, or practice gear effects in the Runner Recall quiz.">
+  <title>Runner Recall · Marathon</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="catalog.css">
+  <script defer src="artwork.js"></script>
+  <script defer src="items.js"></script>
+  <script defer src="quiz.js"></script>
+  <script defer src="catalog.js"></script>
+</head>
+<body>
+  <header class="masthead">
+    <a class="brand" href="#training" aria-label="Marathon Runner Recall home">
+      <img src="marathon-logo.svg" alt="Marathon" width="157" height="51">
+      <span>Runner Recall</span>
+    </a>
+    <nav class="tabs" aria-label="Site sections">
+      <a href="#training" data-view="quiz" aria-current="page">Quiz</a>
+      <a href="#database" data-view="database">Database</a>
+    </nav>
+  </header>
+
+  <main>
+    <div id="quiz-view" class="view">
+      <div class="intro"><h1>Know your gear.</h1><p>Learn Marathon item effects one question at a time.</p></div>
+      <nav id="filters" aria-label="Item category"></nav>
+      <div class="layout">
+        <section id="quiz" aria-label="Quiz"></section>
+        <aside>
+          <h2>Training progress</h2><strong id="known"></strong><progress id="progress"></progress><p id="due"></p>
+          <label for="mode">Practice mode</label>
+          <select id="mode"><option value="choice">Multiple choice</option><option value="recall">Recall, then reveal</option></select>
+          <p class="hint">Try saying the effect before you answer. Missed cards come back sooner.</p>
+        </aside>
+      </div>
+      <footer>
+        <span id="coverage"></span>
+        <details>
+          <summary>Sources and learning method</summary>
+          <p>Implant effects are based on <a href="https://marathonwiki.org/wiki/implants">Marathon Game Wiki</a>, supplemented by <a href="https://tauceti.gg/db">TauCeti.GG</a>. Only written perks and effects are tested. Stat-only items, stat lines, and prestige-only extras are left out.</p>
+          <p>Item art is primarily from the <a href="https://marathonthegame.fandom.com/wiki/Implants">Marathon Wiki on Fandom</a>, with supplemental art where needed. "Shared art" is not a unique identifier.</p>
+          <p><a href="https://doi.org/10.1111/j.1467-9280.2006.01693.x">Roediger &amp; Karpicke (2006)</a> found that retrieving information improved delayed retention compared with restudying. <a href="https://doi.org/10.1037/0033-2909.132.3.354">Cepeda et al. (2006)</a> found benefits from spacing practice.</p>
+        </details>
+      </footer>
+    </div>
+
+    <div id="database-view" class="view" hidden>
+      <div class="intro catalog-intro">
+        <h1>Item database</h1>
+        <p>Search Marathon's item definitions, from salvage and valuables to gear, cosmetics, and rewards.</p>
+      </div>
+      <nav id="quick-filters" aria-label="Popular item categories"></nav>
+      <div class="controls">
+        <label class="catalog-search">Search items
+          <input id="catalog-search" type="search" placeholder="Name, description, or type" autocomplete="off">
+        </label>
+        <label>Category<select id="catalog-category"><option value="">All categories</option></select></label>
+        <label>Sort<select id="catalog-sort"><option value="az">Name A–Z</option><option value="za">Name Z–A</option><option value="rarity">Highest rarity</option></select></label>
+      </div>
+      <nav id="rarity-filters" aria-label="Rarity filters"></nav>
+      <div class="results-bar">
+        <p id="catalog-status" aria-live="polite"></p>
+        <button id="catalog-clear" type="button" hidden>Clear filters</button>
+      </div>
+      <div id="catalog-results" class="catalog-results" aria-label="Items"></div>
+      <nav id="catalog-pages" class="pages" aria-label="Result pages" hidden>
+        <button id="catalog-prev" type="button">Previous</button>
+        <span id="catalog-page"></span>
+        <button id="catalog-next" type="button">Next</button>
+      </nav>
+      <footer>
+        Symbiosis catalog: <a href="https://marathonthegame.fandom.com/wiki/Marathon_Wiki">Marathon Wiki on Fandom</a>, checked against <a href="https://www.bungie.net/7/en/News/article/marathon_update_1_3_0">Bungie?s patch notes</a>, with supplemental entries from <a href="https://marathonmeta.gg/unique-weapons">Marathon Meta</a> and <a href="https://tauceti.gg/db">TauCeti.GG</a>. Each item links to its source.
+      </footer>
+    </div>
+  </main>
+
+  <footer class="site-disclaimer">Marathon&trade; is a trademark of Bungie, Inc. This site is not affiliated with or endorsed by Bungie.</footer>
+
+  <dialog id="item-detail" aria-labelledby="item-name">
+    <div class="detail-top">
+      <div id="item-art" class="item-art"></div>
+      <form method="dialog"><button type="submit" aria-label="Close item details">Close</button></form>
+    </div>
+    <p id="item-image-note" class="art-note" hidden></p>
+    <div id="item-meta" class="item-meta"></div>
+    <h2 id="item-name"></h2>
+    <div id="item-price" hidden></div>
+    <p id="item-price-note" class="art-note" hidden></p>
+    <p id="item-description"></p>
+    <details id="item-stats-wrap"><summary>Recorded modifiers</summary><dl id="item-stats"></dl></details>
+    <a id="item-source" target="_blank" rel="noopener">View item source</a>
+  </dialog>
+</body>
+</html>
+
