@@ -39,12 +39,12 @@
     if (lazy) image.loading = "lazy";
     image.addEventListener("error", () => {
       if (item.cutoutImage && image.getAttribute("src") === item.cutoutImage) {
-        image.src = item.image;
+        window.loadItemArt(image, item.image);
       } else {
         box.textContent = "Image unavailable";
       }
     });
-    image.src = item.cutoutImage || item.image;
+    window.loadItemArt(image, item.cutoutImage || item.image);
     box.append(image);
     return box;
   }

@@ -71,7 +71,7 @@ function next(allowEarly = false, focus = false) {
       if (img.naturalWidth / img.naturalHeight >= 1.65) artwork.classList.add("implant-emblem");
     };
   }
-  img.src = card.icon;
+  window.loadItemArt(img, card.icon);
   if (card.iconShared) el("span", "Shared art", artwork, "art-note");
   const cue = el("div","",prompt);
   el("div", card.kind, cue, "tag");

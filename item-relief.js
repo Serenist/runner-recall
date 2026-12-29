@@ -53,24 +53,26 @@
     const fit = css.objectFit === "cover" ? Math.max : Math.min;
     const scale = fit((img.offsetWidth-2*inset)/img.naturalWidth,
       (img.offsetHeight-2*inset)/img.naturalHeight);
-    const side = Math.max(img.offsetHeight,
+    const {zoom,dx,dy} = window.itemFraming(img,img.naturalWidth*scale,img.naturalHeight*scale);
+    const side = zoom !== 1 ? Math.max(img.offsetWidth,img.offsetHeight) : Math.max(img.offsetHeight,
       Math.min(img.offsetWidth, Math.ceil(img.naturalWidth*scale)+12));
     const unit = Math.min(img.offsetWidth,img.offsetHeight);
-    const res = Math.ceil(side*Math.min(2,Math.max(1.5,devicePixelRatio))/N)*N;
+    const res = Math.ceil(side*Math.min(3,Math.max(2,devicePixelRatio))/N)*N;
     const step = res/N;
     const texture = document.createElement("canvas");
     texture.width = texture.height = res;
     const source = texture.getContext("2d");
     if (!source) return;
     const w=img.naturalWidth*scale*res/side, h=img.naturalHeight*scale*res/side;
+    const left=(res-w*zoom)/2+dx*res/side, top=(res-h*zoom)/2+dy*res/side;
     source.imageSmoothingQuality = "high";
     const outline = window.itemShape(img);
     if (outline && outline !== "static") {
-      source.setTransform(w/1000,0,0,h/1000,(res-w)/2,(res-h)/2);
+      source.setTransform(w*zoom/1000,0,0,h*zoom/1000,left,top);
       source.clip(new Path2D(outline));
       source.resetTransform();
     }
-    source.drawImage(img,(res-w)/2,(res-h)/2,w,h);
+    source.drawImage(img,left,top,w*zoom,h*zoom);
     const canvas = document.createElement("canvas");
     canvas.width = canvas.height = res;
     canvas.setAttribute("aria-hidden","true");
