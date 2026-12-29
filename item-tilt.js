@@ -11,6 +11,7 @@
     for (const [tile, state] of moving) {
       const { img, tx, ty, size } = state;
       if (!tile.isConnected || !tile.contains(img)) {
+        state.mesh?.remove();
         moving.delete(tile);
         continue;
       }
@@ -27,11 +28,20 @@
       if (Math.hypot(tx-x, ty-y, vx/25, vy/25) < 0.002) {
         moving.delete(tile);
         if (tile !== active?.tile) {
+          state.mesh?.remove();
           img.style.removeProperty("transform");
           continue;
         }
       }
-      // The backpack in the recording travels about 4–5 px in a 104 px slot.
+      if (!state.mesh && img.naturalWidth) {
+        img.style.removeProperty("transform");
+        state.mesh = window.itemRelief?.(img);
+      }
+      if (state.mesh) {
+        state.mesh.draw(x,y);
+        continue;
+      }
+      // The backpack in the recording travels about 4â€“5 px in a 104 px slot.
       img.style.transform = `translate3d(${x*size*.045}px,${y*size*.035}px,0)
         perspective(${size*2.6}px) rotateZ(${-x*1.35}deg)
         rotateX(${-y*7}deg) rotateY(${x*8}deg)`;
@@ -78,9 +88,13 @@
   });
   document.addEventListener("pointercancel", release);
   window.addEventListener("blur", release);
+  window.addEventListener("resize", release);
   reduced.addEventListener("change", () => {
     release();
-    for (const { img } of moving.values()) img.style.removeProperty("transform");
+    for (const { img, mesh } of moving.values()) {
+      mesh?.remove();
+      img.style.removeProperty("transform");
+    }
     moving.clear();
   });
 })();

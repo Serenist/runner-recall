@@ -74,6 +74,7 @@ dialog::backdrop{background:#080c09d8;backdrop-filter:blur(5px)}
 .item-art,.detail-top .item-art,#quiz .prompt img{background:none}
 #quiz .prompt img{border-color:transparent}
 .item-card:hover:not(:disabled),.item-card:focus-visible{transform:none}
+.item-art,#quiz .artwork{position:relative;overflow:hidden}
 .item-art img,#quiz .artwork img{pointer-events:none;transition:none}
 .item-card{border-radius:4px;transition:border-color 75ms,box-shadow 75ms}
 .item-card:hover:not(:disabled),.item-card:focus-visible{

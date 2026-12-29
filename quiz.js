@@ -59,6 +59,7 @@ function next(allowEarly = false, focus = false) {
   const prompt = el("div", "", quiz, "prompt");
   const artwork = el("div", "", prompt, "artwork");
   const img = el("img", "", artwork);
+  img.dataset.kind = card.kind;
   img.alt = card.iconShared ? "Shared " + card.kind.toLowerCase() + " artwork" : card.name + " item icon";
   img.onerror = () => {
     img.remove();

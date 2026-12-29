@@ -32,6 +32,8 @@
       return box;
     }
     const image = element("img");
+    image.dataset.kind = item.category;
+    image.dataset.name = item.name;
     image.alt = lazy ? "" : item.name;
     image.decoding = "async";
     if (lazy) image.loading = "lazy";
