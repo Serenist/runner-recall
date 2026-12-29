@@ -78,14 +78,14 @@ dialog::backdrop{background:#080c09d8;backdrop-filter:blur(5px)}
   body{cursor:url("runner-cursor.svg") 4 3,default}
   a,button:not(:disabled),summary,select{cursor:pointer}
 }
-@media (hover:hover) and (pointer:fine) and (prefers-reduced-motion:no-preference){
+@media (prefers-reduced-motion:no-preference){
   .item-art img,#quiz .artwork img{
     pointer-events:none;
-    transform:perspective(420px) rotateX(var(--tilt-x,0deg)) rotateY(var(--tilt-y,0deg));
+    transform:perspective(360px) translate(0,0) rotateX(0deg) rotateY(0deg) scale(1);
     transition:transform 180ms ease-out;
   }
   .item-tilting .item-art img,#item-art.item-tilting img,#quiz .artwork.item-tilting img{
-    transform:perspective(420px) rotateX(var(--tilt-x)) rotateY(var(--tilt-y)) scale(1.05);
+    transform:perspective(360px) translate(var(--shift-x),var(--shift-y)) rotateX(var(--tilt-x)) rotateY(var(--tilt-y)) scale(1.12);
     transition-duration:90ms;
   }
 }
