@@ -16,20 +16,47 @@
     ].map(([u,v]) => (left+u)+"px "+(top+v)+"px").join(",") + ')';
     img.style.scale = Math.min(1.7, img.offsetHeight/94, img.offsetWidth/92);
   }
+  // Coordinates in the salvage capture. Clip the object before moving it,
+  // leaving the rarity tabs, prices, stack counts and grid behind.
+  const salvage = new Map([
+    ["Deimosite Rods", [781,533,63,37,
+      "M0 21 Q0 16 4 15 L14 12 L14 8 L28 4 L36 6 L51 1 Q55 0 57 3 Q63 2 61 11 Q65 17 61 20 L47 25 L47 28 L32 33 L28 32 L13 36 Q9 37 7 34 Q0 35 1 26 L3 25 Z"]],
+    ["Anomalous Wire", [730,417,54,58,
+      "M1 34 Q2 30 9 28 L31 22 Q42 19 48 1 L50 2 L46 12 L53 7 L54 9 L42 19 L35 23 Q42 24 40 31 L40 49 Q29 58 11 57 Q0 56 1 52 Z"]],
+    ["Drone Node", [141,629,57,53,
+      "M1 20 L5 13 L14 9 L12 5 L26 0 L44 4 L43 11 L53 17 Q57 19 56 28 L55 40 L43 46 L39 46 L31 52 L17 51 L12 47 L5 46 L1 40 Z"]],
+    ["Dynamic Compounds", [246,538,61,25,
+      "M0 15 L13 13 L44 1 L61 5 L61 11 L34 21 L17 19 L16 23 L5 25 L0 21 Z"]]
+  ]);
+  // The tracking badge covers the corner of the Enhanced coil.
+  salvage.set("Altered Wire", salvage.get("Anomalous Wire"));
+  function frameSalvage(img) {
+    const [x,y,w,h,path] = salvage.get(img.dataset.name);
+    const left = Math.round((img.offsetWidth-w)/2);
+    const top = Math.round((img.offsetHeight-h)/2);
+    img.style.objectPosition = (left-x)+"px "+(top-y)+"px";
+    const placed = path.replace(/([0-9]+) ([0-9]+)/g, (_,u,v) => (+u+left)+" "+(+v+top));
+    img.style.clipPath = 'path("' + placed + '")';
+    img.style.scale = Math.min(1.7, Math.round(img.offsetHeight/94*2)/2, img.offsetWidth/(w+12));
+  }
   const shape = img => window.itemOutlines?.[img.dataset.outline || img.getAttribute("src")];
   window.loadItemArt = (img, original) => {
     const type = original.match(/\/(?:Green_)?([A-Za-z]+)_Core\.png\//)?.[1];
-    if (img.dataset.kind === "Cores" && cores.has(type)) {
-      img.dataset.core = type;
+    const isCore = img.dataset.kind === "Cores" && cores.has(type);
+    const isSalvage = img.dataset.kind === "Salvage" && salvage.has(img.dataset.name);
+    if (isCore || isSalvage) {
+      if (isCore) img.dataset.core = type;
+      else img.dataset.salvage = "true";
       img.loading = "eager";
       img.style.cssText = "object-fit:none;padding:0;border:0;clip-path:inset(50%)";
       img.addEventListener("error", event => {
         event.stopImmediatePropagation();
         delete img.dataset.core;
+        delete img.dataset.salvage;
         img.style.cssText = "";
         img.src = original;
       }, {capture:true, once:true});
-      img.src = "core-icons.png";
+      img.src = isCore ? "core-icons.png" : "salvage-icons.png";
       return;
     }
     const render = window.itemRenders?.[original];
@@ -62,6 +89,7 @@
   });
   function fit(img) {
     if (img.dataset.core) return frameCore(img);
+    if (img.dataset.salvage) return frameSalvage(img);
     const path = shape(img);
     if (!img.offsetWidth || !img.naturalWidth || !path || path === "static") {
       img.style.removeProperty("clip-path");
@@ -89,7 +117,7 @@
   document.addEventListener("load", event => {
     const img = event.target;
     if (!(img instanceof HTMLImageElement) || !img.dataset.kind) return;
-    if (!img.dataset.core && (!shape(img) || shape(img) === "static")) return;
+    if (!img.dataset.core && !img.dataset.salvage && (!shape(img) || shape(img) === "static")) return;
     observer.observe(img);
     fit(img);
   }, true);
