@@ -74,18 +74,15 @@ dialog::backdrop{background:#080c09d8;backdrop-filter:blur(5px)}
 .item-art,.detail-top .item-art,#quiz .prompt img{background:none}
 #quiz .prompt img{border-color:transparent}
 .item-card:hover:not(:disabled),.item-card:focus-visible{transform:none}
-@media (hover:hover) and (pointer:fine){
-  body{cursor:url("runner-cursor.svg") 4 3,default}
-  a,button:not(:disabled),summary,select{cursor:pointer}
+.item-art img,#quiz .artwork img{pointer-events:none;transition:none}
+.item-card{border-radius:4px;transition:border-color 75ms,box-shadow 75ms}
+.item-card:hover:not(:disabled),.item-card:focus-visible{
+  --edge:var(--rarity,#d4d5da);
+  border-color:var(--edge);
+  box-shadow:inset 0 0 0 1px var(--edge);
+  background:linear-gradient(115deg,color-mix(in srgb,var(--edge) 14%,#18191e),#191a20 85%);
 }
-@media (prefers-reduced-motion:no-preference){
-  .item-art img,#quiz .artwork img{
-    pointer-events:none;
-    transform:perspective(360px) translate(0,0) rotateX(0deg) rotateY(0deg) scale(1);
-    transition:transform 180ms ease-out;
-  }
-  .item-tilting .item-art img,#item-art.item-tilting img,#quiz .artwork.item-tilting img{
-    transform:perspective(360px) translate(var(--shift-x),var(--shift-y)) rotateX(var(--tilt-x)) rotateY(var(--tilt-y)) scale(1.12);
-    transition-duration:90ms;
-  }
+@media (hover:hover) and (pointer:fine){
+  html,body,dialog{cursor:url("runner-cursor.svg?v=vault") 2 1,default}
+  a,button:not(:disabled),summary,select{cursor:url("runner-hand.svg") 12 2,pointer}
 }
