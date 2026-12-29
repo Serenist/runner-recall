@@ -64,6 +64,12 @@
     if (!source) return;
     const w=img.naturalWidth*scale*res/side, h=img.naturalHeight*scale*res/side;
     source.imageSmoothingQuality = "high";
+    const outline = window.itemShape(img);
+    if (outline && outline !== "static") {
+      source.setTransform(w/1000,0,0,h/1000,(res-w)/2,(res-h)/2);
+      source.clip(new Path2D(outline));
+      source.resetTransform();
+    }
     source.drawImage(img,(res-w)/2,(res-h)/2,w,h);
     const canvas = document.createElement("canvas");
     canvas.width = canvas.height = res;

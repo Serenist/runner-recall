@@ -70,7 +70,7 @@
     if (tile !== active?.tile) release();
     if (!tile) return;
     const img = tile.querySelector(".item-art img, #item-art img, #quiz .artwork img");
-    if (!img) return;
+    if (!img || window.itemShape(img) === "static") return;
     const bounds = tile.getBoundingClientRect();
     active = active || moving.get(tile) || {
       tile, img, size: img.offsetHeight, x:0, y:0, vx:0, vy:0
