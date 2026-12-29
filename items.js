@@ -281,11 +281,11 @@ window.items = [
     "name": "Adaptive Barrier",
     "effect": "While Riot Barricade is active, your shield regeneration is greatly increased.",
     "source": "https://tauceti.gg/db/cores/adaptive-barrier",
-    "icon": "https://static.wikia.nocookie.net/marathonthegame/images/8/83/Purple_Destroyer_Core.png/revision/latest/scale-to-width-down/128?cb=20261209084340",
+    "icon": "https://static.wikia.nocookie.net/marathonthegame/images/a/a5/Green_Destroyer_Core.png/revision/latest/scale-to-width-down/128?cb=20261209084322",
     "wiki": "",
     "shell": "Destroyer",
     "iconShared": true,
-    "iconSource": "https://marathonthegame.fandom.com/wiki/Adaptive_Barrier"
+    "iconSource": "https://marathonthegame.fandom.com/wiki/Implants"
   },
   {
     "id": "cores-adrenalcore",
@@ -293,11 +293,11 @@ window.items = [
     "name": "Adrenal Core",
     "effect": "While Amplified, your movement abilities generate even less heat. Using a Cardio Kick extends Amplify's duration.",
     "source": "https://tauceti.gg/db/cores/adrenal-core",
-    "icon": "https://static.wikia.nocookie.net/marathonthegame/images/9/9f/Purple_Vandal_Core.png/revision/latest/scale-to-width-down/128?cb=20261209084357",
+    "icon": "https://static.wikia.nocookie.net/marathonthegame/images/1/16/Green_Vandal_Core.png/revision/latest/scale-to-width-down/128?cb=20261209084334",
     "wiki": "",
     "shell": "Vandal",
     "iconShared": true,
-    "iconSource": "https://marathonthegame.fandom.com/wiki/Adrenal_Core"
+    "iconSource": "https://marathonthegame.fandom.com/wiki/Implants"
   },
   {
     "id": "cores-adrenalinerush",
@@ -309,7 +309,7 @@ window.items = [
     "wiki": "",
     "shell": "Vandal",
     "iconShared": true,
-    "iconSource": "https://marathonthegame.fandom.com/wiki/Adrenaline_Rush"
+    "iconSource": "https://marathonthegame.fandom.com/wiki/Implants"
   },
   {
     "id": "cores-advancedtracking",
@@ -317,11 +317,11 @@ window.items = [
     "name": "Advanced Tracking",
     "effect": "Tracker Drone marks targets it damages, revealing them to your crew.",
     "source": "https://tauceti.gg/db/cores/advanced-tracking",
-    "icon": "https://img.gameguidesbox.com/database/marathon/cores/advanced-tracking.png",
+    "icon": "https://static.wikia.nocookie.net/marathonthegame/images/b/b8/Green_Recon_Core.png/revision/latest/scale-to-width-down/128?cb=20261209084323",
     "wiki": "",
     "shell": "Recon",
     "iconShared": true,
-    "iconSource": "https://gameguidesbox.com/marathon/database/"
+    "iconSource": "https://marathonthegame.fandom.com/wiki/Implants"
   },
   {
     "id": "cores-airborneassault",
@@ -329,11 +329,11 @@ window.items = [
     "name": "Airborne Assault",
     "effect": "One more Vertical Launch charge.",
     "source": "https://tauceti.gg/db/cores/airborne-assault",
-    "icon": "https://static.wikia.nocookie.net/marathonthegame/images/6/61/Blue_Bishop_Core.png/revision/latest/scale-to-width-down/128?cb=20261209084241",
+    "icon": "https://static.wikia.nocookie.net/marathonthegame/images/b/b2/Green_Bishop_Core.png/revision/latest/scale-to-width-down/128?cb=20261209084319",
     "wiki": "",
     "shell": "Bishop",
     "iconShared": true,
-    "iconSource": "https://marathonthegame.fandom.com/wiki/Airborne_Assault"
+    "iconSource": "https://marathonthegame.fandom.com/wiki/Implants"
   },
   {
     "id": "cores-anklebreaker",
@@ -341,11 +341,11 @@ window.items = [
     "name": "Ankle Breaker",
     "effect": "Your Thruster generates less heat while a hostile is nearby.",
     "source": "https://tauceti.gg/db/cores/ankle-breaker",
-    "icon": "https://static.wikia.nocookie.net/marathonthegame/images/e/e7/Blue_Destroyer_Core.png/revision/latest/scale-to-width-down/128?cb=20261209084243",
+    "icon": "https://static.wikia.nocookie.net/marathonthegame/images/a/a5/Green_Destroyer_Core.png/revision/latest/scale-to-width-down/128?cb=20261209084322",
     "wiki": "",
     "shell": "Destroyer",
     "iconShared": true,
-    "iconSource": "https://marathonthegame.fandom.com/wiki/Ankle_Breaker"
+    "iconSource": "https://marathonthegame.fandom.com/wiki/Implants"
   },
   {
     "id": "cores-badcop",
@@ -357,7 +357,7 @@ window.items = [
     "wiki": "",
     "shell": "Recon",
     "iconShared": true,
-    "iconSource": "https://marathonthegame.fandom.com/wiki/Bad_Cop"
+    "iconSource": "https://marathonthegame.fandom.com/wiki/Implants"
   },
   {
     "id": "cores-blastoff",
@@ -365,11 +365,11 @@ window.items = [
     "name": "Blast Off",
     "effect": "Knockback no longer deals self-damage, instead propelling you away from the blast.",
     "source": "https://tauceti.gg/db/cores/blast-off",
-    "icon": "https://static.wikia.nocookie.net/marathonthegame/images/c/c7/Blue_Vandal_Core.png/revision/latest/scale-to-width-down/128?cb=20261209084255",
+    "icon": "https://static.wikia.nocookie.net/marathonthegame/images/1/16/Green_Vandal_Core.png/revision/latest/scale-to-width-down/128?cb=20261209084334",
     "wiki": "",
     "shell": "Vandal",
     "iconShared": true,
-    "iconSource": "https://marathonthegame.fandom.com/wiki/Blast_Off"
+    "iconSource": "https://marathonthegame.fandom.com/wiki/Implants"
   },
   {
     "id": "cores-bombardier",
@@ -381,7 +381,7 @@ window.items = [
     "wiki": "",
     "shell": "Destroyer",
     "iconShared": true,
-    "iconSource": "https://marathonthegame.fandom.com/wiki/Bombardier"
+    "iconSource": "https://marathonthegame.fandom.com/wiki/Implants"
   },
   {
     "id": "cores-bombingrun",
@@ -393,7 +393,7 @@ window.items = [
     "wiki": "",
     "shell": "Destroyer",
     "iconShared": true,
-    "iconSource": "https://marathonthegame.fandom.com/wiki/Bombing_Run"
+    "iconSource": "https://marathonthegame.fandom.com/wiki/Implants"
   },
   {
     "id": "cores-botique",
@@ -401,11 +401,11 @@ window.items = [
     "name": "Botique",
     "effect": "The Finer Things also grants weapon reload speed and Agility based on the number of items in your Backpack.",
     "source": "https://tauceti.gg/db/cores/botique",
-    "icon": "https://cdn.tauceti.gg/images/1772473063490-n04lbg8sf.webp",
+    "icon": "https://static.wikia.nocookie.net/marathonthegame/images/9/9b/Green_Thief_Core.png/revision/latest/scale-to-width-down/128?cb=20261209084330",
     "wiki": "",
     "shell": "Thief",
     "iconShared": true,
-    "iconSource": "https://tauceti.gg/db/cores/botique"
+    "iconSource": "https://marathonthegame.fandom.com/wiki/Implants"
   },
   {
     "id": "cores-breakandenter",
@@ -413,11 +413,11 @@ window.items = [
     "name": "Break and Enter",
     "effect": "Gain a second charge for your Grapple Device.",
     "source": "https://tauceti.gg/db/cores/break-and-enter",
-    "icon": "https://static.wikia.nocookie.net/marathonthegame/images/7/7a/Gold_Thief_Core.png/revision/latest/scale-to-width-down/128?cb=20261209084310",
+    "icon": "https://static.wikia.nocookie.net/marathonthegame/images/9/9b/Green_Thief_Core.png/revision/latest/scale-to-width-down/128?cb=20261209084330",
     "wiki": "",
     "shell": "Thief",
     "iconShared": true,
-    "iconSource": "https://marathonthegame.fandom.com/wiki/Break_and_Enter"
+    "iconSource": "https://marathonthegame.fandom.com/wiki/Implants"
   },
   {
     "id": "cores-breathingspace",
@@ -429,7 +429,7 @@ window.items = [
     "wiki": "",
     "shell": "Assassin",
     "iconShared": true,
-    "iconSource": "https://marathonthegame.fandom.com/wiki/Breathing_Space"
+    "iconSource": "https://marathonthegame.fandom.com/wiki/Implants"
   },
   {
     "id": "cores-bullrush",
@@ -437,11 +437,11 @@ window.items = [
     "name": "Bullrush",
     "effect": "Your Riot Barricade does not passively drain energy while you perform your Tactical Sprint.",
     "source": "https://tauceti.gg/db/cores/bullrush",
-    "icon": "https://static.wikia.nocookie.net/marathonthegame/images/8/83/Purple_Destroyer_Core.png/revision/latest/scale-to-width-down/128?cb=20261209084340",
+    "icon": "https://static.wikia.nocookie.net/marathonthegame/images/a/a5/Green_Destroyer_Core.png/revision/latest/scale-to-width-down/128?cb=20261209084322",
     "wiki": "",
     "shell": "Destroyer",
     "iconShared": true,
-    "iconSource": "https://marathonthegame.fandom.com/wiki/Bullrush"
+    "iconSource": "https://marathonthegame.fandom.com/wiki/Implants"
   },
   {
     "id": "cores-callingcard",
@@ -449,11 +449,11 @@ window.items = [
     "name": "Calling Card",
     "effect": "Disrupt Cannon also Hacks targets caught in the blast.",
     "source": "https://tauceti.gg/db/cores/calling-card",
-    "icon": "https://static.wikia.nocookie.net/marathonthegame/images/9/91/Gold_Vandal_Core.png/revision/latest/scale-to-width-down/128?cb=20261209084315",
+    "icon": "https://static.wikia.nocookie.net/marathonthegame/images/1/16/Green_Vandal_Core.png/revision/latest/scale-to-width-down/128?cb=20261209084334",
     "wiki": "",
     "shell": "Vandal",
     "iconShared": true,
-    "iconSource": "https://marathonthegame.fandom.com/wiki/Calling_Card"
+    "iconSource": "https://marathonthegame.fandom.com/wiki/Implants"
   },
   {
     "id": "cores-casethejoint",
@@ -461,11 +461,11 @@ window.items = [
     "name": "Case the Joint",
     "effect": "Your X-Ray Visor has increased vision range.",
     "source": "https://tauceti.gg/db/cores/case-the-joint",
-    "icon": "https://static.wikia.nocookie.net/marathonthegame/images/7/76/Purple_Thief_Core.png/revision/latest/scale-to-width-down/128?cb=20261209084353",
+    "icon": "https://static.wikia.nocookie.net/marathonthegame/images/9/9b/Green_Thief_Core.png/revision/latest/scale-to-width-down/128?cb=20261209084330",
     "wiki": "",
     "shell": "Thief",
     "iconShared": true,
-    "iconSource": "https://marathonthegame.fandom.com/wiki/Case_The_Joint"
+    "iconSource": "https://marathonthegame.fandom.com/wiki/Implants"
   },
   {
     "id": "cores-cashflow",
@@ -473,11 +473,11 @@ window.items = [
     "name": "Cash Flow",
     "effect": "Opening an unlooted container pings a nearby data card.",
     "source": "https://tauceti.gg/db/cores/cash-flow",
-    "icon": "https://cdn.tauceti.gg/images/1772814275496-xqloy69y2.webp",
+    "icon": "https://static.wikia.nocookie.net/marathonthegame/images/4/4c/Standard_Core.png/revision/latest/scale-to-width-down/128?cb=20261209084359",
     "wiki": "",
     "shell": "",
     "iconShared": true,
-    "iconSource": "https://tauceti.gg/db/cores/cash-flow"
+    "iconSource": "https://marathonthegame.fandom.com/wiki/Implants"
   },
   {
     "id": "cores-cloakanddagger",
@@ -485,11 +485,11 @@ window.items = [
     "name": "Cloak and Dagger",
     "effect": "Smoke Cloud lasts longer and covers a larger area.",
     "source": "https://tauceti.gg/db/cores/cloak-and-dagger",
-    "icon": "https://static.wikia.nocookie.net/marathonthegame/images/f/ff/Purple_Assassin_Core.png/revision/latest/scale-to-width-down/128?cb=20261209084336",
+    "icon": "https://static.wikia.nocookie.net/marathonthegame/images/7/77/Green_Assassin_Core.png/revision/latest/scale-to-width-down/128?cb=20261209084317",
     "wiki": "",
     "shell": "Assassin",
     "iconShared": true,
-    "iconSource": "https://marathonthegame.fandom.com/wiki/Cloak_and_Dagger"
+    "iconSource": "https://marathonthegame.fandom.com/wiki/Implants"
   },
   {
     "id": "cores-closeandpersonal",
@@ -497,11 +497,11 @@ window.items = [
     "name": "Close And Personal",
     "effect": "Your melee and knife attacks generate less heat.",
     "source": "https://tauceti.gg/db/cores/close-and-personal",
-    "icon": "https://cdn.tauceti.gg/images/1772814233910-ywoqfp544.webp",
+    "icon": "https://static.wikia.nocookie.net/marathonthegame/images/4/4c/Standard_Core.png/revision/latest/scale-to-width-down/128?cb=20261209084359",
     "wiki": "",
     "shell": "",
     "iconShared": true,
-    "iconSource": "https://tauceti.gg/db/cores/close-and-personal"
+    "iconSource": "https://marathonthegame.fandom.com/wiki/Implants"
   },
   {
     "id": "cores-clusterpayload",
@@ -509,11 +509,11 @@ window.items = [
     "name": "Cluster Payload",
     "effect": "Your Tracker Drone detonates into shrapnel submunitions that explode on impact, dealing additional damage.",
     "source": "https://tauceti.gg/db/cores/cluster-payload",
-    "icon": "https://static.wikia.nocookie.net/marathonthegame/images/9/9c/Purple_Recon_Core.png/revision/latest/scale-to-width-down/128?cb=20261209084343",
+    "icon": "https://static.wikia.nocookie.net/marathonthegame/images/b/b8/Green_Recon_Core.png/revision/latest/scale-to-width-down/128?cb=20261209084323",
     "wiki": "",
     "shell": "Recon",
     "iconShared": true,
-    "iconSource": "https://marathonthegame.fandom.com/wiki/Cluster_Payload"
+    "iconSource": "https://marathonthegame.fandom.com/wiki/Implants"
   },
   {
     "id": "cores-combatmedic",
@@ -521,11 +521,11 @@ window.items = [
     "name": "Combat Medic",
     "effect": "While inside Restoration Field, you and allies gain increased damage resistance.",
     "source": "https://tauceti.gg/db/cores/combat-medic",
-    "icon": "https://static.wikia.nocookie.net/marathonthegame/images/3/32/Blue_Triage_Core.png/revision/latest/scale-to-width-down/128?cb=20261209084252",
+    "icon": "https://static.wikia.nocookie.net/marathonthegame/images/4/49/Green_Triage_Core.png/revision/latest/scale-to-width-down/128?cb=20261209084332",
     "wiki": "",
     "shell": "Triage",
     "iconShared": true,
-    "iconSource": "https://marathonthegame.fandom.com/wiki/Combat_Medic"
+    "iconSource": "https://marathonthegame.fandom.com/wiki/Implants"
   },
   {
     "id": "cores-communalcleanse",
@@ -537,7 +537,7 @@ window.items = [
     "wiki": "",
     "shell": "",
     "iconShared": true,
-    "iconSource": "https://marathonthegame.fandom.com/wiki/Communal_Cleanse"
+    "iconSource": "https://marathonthegame.fandom.com/wiki/Implants"
   },
   {
     "id": "cores-complexgeometry",
@@ -545,11 +545,11 @@ window.items = [
     "name": "Complex Geometry",
     "effect": "Hack Kunai ricochets off surfaces and between hostiles.",
     "source": "https://tauceti.gg/db/cores/complex-geometry",
-    "icon": "https://static.wikia.nocookie.net/marathonthegame/images/0/0c/Purple_Bishop_Core.png/revision/latest/scale-to-width-down/128?cb=20261209084338",
+    "icon": "https://static.wikia.nocookie.net/marathonthegame/images/b/b2/Green_Bishop_Core.png/revision/latest/scale-to-width-down/128?cb=20261209084319",
     "wiki": "",
     "shell": "Bishop",
     "iconShared": true,
-    "iconSource": "https://marathonthegame.fandom.com/wiki/Complex_Geometry"
+    "iconSource": "https://marathonthegame.fandom.com/wiki/Implants"
   },
   {
     "id": "cores-counterattack",
@@ -557,11 +557,11 @@ window.items = [
     "name": "Counter Attack",
     "effect": "When Riot Barricade takes damage, you periodically release a retaliatory missile at your attacker.",
     "source": "https://tauceti.gg/db/cores/counter-attack",
-    "icon": "https://static.wikia.nocookie.net/marathonthegame/images/c/c0/Gold_Destoryer_Core.png/revision/latest/scale-to-width-down/128?cb=20261209084302",
+    "icon": "https://static.wikia.nocookie.net/marathonthegame/images/a/a5/Green_Destroyer_Core.png/revision/latest/scale-to-width-down/128?cb=20261209084322",
     "wiki": "",
     "shell": "Destroyer",
     "iconShared": true,
-    "iconSource": "https://marathonthegame.fandom.com/wiki/Counterattack"
+    "iconSource": "https://marathonthegame.fandom.com/wiki/Implants"
   },
   {
     "id": "cores-crimespree",
@@ -573,7 +573,7 @@ window.items = [
     "wiki": "",
     "shell": "Thief",
     "iconShared": true,
-    "iconSource": "https://marathonthegame.fandom.com/wiki/Crime_Spree"
+    "iconSource": "https://marathonthegame.fandom.com/wiki/Implants"
   },
   {
     "id": "cores-cuttothechase",
@@ -581,11 +581,11 @@ window.items = [
     "name": "Cut To The Chase",
     "effect": "Disrupt Cannon takes less time to overcharge.",
     "source": "https://tauceti.gg/db/cores/cut-to-the-chase",
-    "icon": "https://static.wikia.nocookie.net/marathonthegame/images/c/c7/Blue_Vandal_Core.png/revision/latest/scale-to-width-down/128?cb=20261209084255",
+    "icon": "https://static.wikia.nocookie.net/marathonthegame/images/1/16/Green_Vandal_Core.png/revision/latest/scale-to-width-down/128?cb=20261209084334",
     "wiki": "",
     "shell": "Vandal",
     "iconShared": true,
-    "iconSource": "https://marathonthegame.fandom.com/wiki/Cut_To_The_Chase"
+    "iconSource": "https://marathonthegame.fandom.com/wiki/Implants"
   },
   {
     "id": "cores-dataminer",
@@ -593,11 +593,11 @@ window.items = [
     "name": "Data Miner",
     "effect": "Eliminating a Hacked hostile returns tactical ability energy.",
     "source": "https://tauceti.gg/db/cores/data-miner",
-    "icon": "https://static.wikia.nocookie.net/marathonthegame/images/6/61/Blue_Bishop_Core.png/revision/latest/scale-to-width-down/128?cb=20261209084241",
+    "icon": "https://static.wikia.nocookie.net/marathonthegame/images/b/b2/Green_Bishop_Core.png/revision/latest/scale-to-width-down/128?cb=20261209084319",
     "wiki": "",
     "shell": "Bishop",
     "iconShared": true,
-    "iconSource": "https://marathonthegame.fandom.com/wiki/Data_Miner"
+    "iconSource": "https://marathonthegame.fandom.com/wiki/Implants"
   },
   {
     "id": "cores-doubleedgedsword",
@@ -605,11 +605,11 @@ window.items = [
     "name": "Double Edged Sword",
     "effect": "Grants a second Zenith Blade attack straight after the first.",
     "source": "https://tauceti.gg/db/cores/double-edged-sword",
-    "icon": "https://static.wikia.nocookie.net/marathonthegame/images/7/72/Gold_Bishop_Core.png/revision/latest/scale-to-width-down/128?cb=20261209084300",
+    "icon": "https://static.wikia.nocookie.net/marathonthegame/images/b/b2/Green_Bishop_Core.png/revision/latest/scale-to-width-down/128?cb=20261209084319",
     "wiki": "",
     "shell": "Bishop",
     "iconShared": true,
-    "iconSource": "https://marathonthegame.fandom.com/wiki/Double_Edged_Sword"
+    "iconSource": "https://marathonthegame.fandom.com/wiki/Implants"
   },
   {
     "id": "cores-downforce",
@@ -617,11 +617,11 @@ window.items = [
     "name": "Downforce",
     "effect": "Zenith Blade reaches full charge sooner, and you move faster while charging it.",
     "source": "https://tauceti.gg/db/cores/downforce",
-    "icon": "https://static.wikia.nocookie.net/marathonthegame/images/0/0c/Purple_Bishop_Core.png/revision/latest/scale-to-width-down/128?cb=20261209084338",
+    "icon": "https://static.wikia.nocookie.net/marathonthegame/images/b/b2/Green_Bishop_Core.png/revision/latest/scale-to-width-down/128?cb=20261209084319",
     "wiki": "",
     "shell": "Bishop",
     "iconShared": true,
-    "iconSource": "https://marathonthegame.fandom.com/wiki/Downforce"
+    "iconSource": "https://marathonthegame.fandom.com/wiki/Implants"
   },
   {
     "id": "cores-earlywarningsystem",
@@ -629,11 +629,11 @@ window.items = [
     "name": "Early Warning System",
     "effect": "You receive an alert on your HUD when a hostile Runner is nearby.",
     "source": "https://tauceti.gg/db/cores/early-warning-system",
-    "icon": "https://static.wikia.nocookie.net/marathonthegame/images/3/30/Gold_Recon_Core.png/revision/latest/scale-to-width-down/128?cb=20261209084304",
+    "icon": "https://static.wikia.nocookie.net/marathonthegame/images/b/b8/Green_Recon_Core.png/revision/latest/scale-to-width-down/128?cb=20261209084323",
     "wiki": "",
     "shell": "Recon",
     "iconShared": true,
-    "iconSource": "https://marathonthegame.fandom.com/wiki/Early_Warning_System"
+    "iconSource": "https://marathonthegame.fandom.com/wiki/Implants"
   },
   {
     "id": "cores-echochamber",
@@ -641,11 +641,11 @@ window.items = [
     "name": "Echo Chamber",
     "effect": "Your Echo Pulse releases additional pulses. Defeating hostiles recently pinged by your Echo Pulse returns prime ability energy.",
     "source": "https://tauceti.gg/db/cores/echo-chamber",
-    "icon": "https://static.wikia.nocookie.net/marathonthegame/images/9/9c/Purple_Recon_Core.png/revision/latest/scale-to-width-down/128?cb=20261209084343",
+    "icon": "https://static.wikia.nocookie.net/marathonthegame/images/b/b8/Green_Recon_Core.png/revision/latest/scale-to-width-down/128?cb=20261209084323",
     "wiki": "",
     "shell": "Recon",
     "iconShared": true,
-    "iconSource": "https://marathonthegame.fandom.com/wiki/Echo_Chamber"
+    "iconSource": "https://marathonthegame.fandom.com/wiki/Implants"
   },
   {
     "id": "cores-electronrecapturesinks",
@@ -653,11 +653,11 @@ window.items = [
     "name": "Electron Recapture Sinks",
     "effect": "While your Battery Overcharge is active, defeating a hostile or downing a Runner with a volt weapon instantly restores a portion of the weapon's charge.",
     "source": "https://tauceti.gg/db/cores/electron-recapture-sinks",
-    "icon": "https://static.wikia.nocookie.net/marathonthegame/images/3/32/Blue_Triage_Core.png/revision/latest/scale-to-width-down/128?cb=20261209084252",
+    "icon": "https://static.wikia.nocookie.net/marathonthegame/images/4/49/Green_Triage_Core.png/revision/latest/scale-to-width-down/128?cb=20261209084332",
     "wiki": "",
     "shell": "Triage",
     "iconShared": true,
-    "iconSource": "https://marathonthegame.fandom.com/wiki/Electron_Recapture_Sinks"
+    "iconSource": "https://marathonthegame.fandom.com/wiki/Implants"
   },
   {
     "id": "cores-eminentdomain",
@@ -665,11 +665,11 @@ window.items = [
     "name": "Eminent Domain",
     "effect": "Runner grenades neutralized by your Defender System fall to the floor and become lootable.",
     "source": "https://tauceti.gg/db/cores/eminent-domain",
-    "icon": "https://static.wikia.nocookie.net/marathonthegame/images/f/fe/Gold_Sentinel_Core.png/revision/latest/scale-to-width-down/128?cb=20261209084307",
+    "icon": "https://static.wikia.nocookie.net/marathonthegame/images/1/17/Green_Sentinel_Core.png/revision/latest/scale-to-width-down/128?cb=20261209084325",
     "wiki": "",
-    "shell": "",
+    "shell": "Sentinel",
     "iconShared": true,
-    "iconSource": "https://marathonthegame.fandom.com/wiki/Eminent_Domain"
+    "iconSource": "https://marathonthegame.fandom.com/wiki/Implants"
   },
   {
     "id": "cores-exhaustcontrol",
@@ -681,7 +681,7 @@ window.items = [
     "wiki": "",
     "shell": "Bishop",
     "iconShared": true,
-    "iconSource": "https://marathonthegame.fandom.com/wiki/Exhaust_Control"
+    "iconSource": "https://marathonthegame.fandom.com/wiki/Implants"
   },
   {
     "id": "cores-explosivepayload",
@@ -693,7 +693,7 @@ window.items = [
     "wiki": "",
     "shell": "Destroyer",
     "iconShared": true,
-    "iconSource": "https://marathonthegame.fandom.com/wiki/Explosive_Payload"
+    "iconSource": "https://marathonthegame.fandom.com/wiki/Implants"
   },
   {
     "id": "cores-extendedamp",
@@ -701,11 +701,11 @@ window.items = [
     "name": "Extended Amp",
     "effect": "Amplify lasts longer.",
     "source": "https://tauceti.gg/db/cores/extended-amp",
-    "icon": "https://img.gameguidesbox.com/database/marathon/cores/extended-amp.png",
+    "icon": "https://static.wikia.nocookie.net/marathonthegame/images/1/16/Green_Vandal_Core.png/revision/latest/scale-to-width-down/128?cb=20261209084334",
     "wiki": "",
     "shell": "Vandal",
     "iconShared": true,
-    "iconSource": "https://gameguidesbox.com/marathon/database/"
+    "iconSource": "https://marathonthegame.fandom.com/wiki/Implants"
   },
   {
     "id": "cores-extendedbattery",
@@ -713,11 +713,11 @@ window.items = [
     "name": "Extended Battery",
     "effect": "Pickpocket Drone has extended battery life.",
     "source": "https://tauceti.gg/db/cores/extended-battery",
-    "icon": "https://static.wikia.nocookie.net/marathonthegame/images/7/76/Purple_Thief_Core.png/revision/latest/scale-to-width-down/128?cb=20261209084353",
+    "icon": "https://static.wikia.nocookie.net/marathonthegame/images/9/9b/Green_Thief_Core.png/revision/latest/scale-to-width-down/128?cb=20261209084330",
     "wiki": "",
     "shell": "Thief",
     "iconShared": true,
-    "iconSource": "https://marathonthegame.fandom.com/wiki/Extended_Battery"
+    "iconSource": "https://marathonthegame.fandom.com/wiki/Implants"
   },
   {
     "id": "cores-extendedfield",
@@ -725,11 +725,11 @@ window.items = [
     "name": "Extended Field",
     "effect": "Restoration Field covers a larger area and lasts longer.",
     "source": "https://tauceti.gg/db/cores/extended-field",
-    "icon": "https://static.wikia.nocookie.net/marathonthegame/images/3/38/Purple_Triage_Core.png/revision/latest/scale-to-width-down/128?cb=20261209084355",
+    "icon": "https://static.wikia.nocookie.net/marathonthegame/images/4/49/Green_Triage_Core.png/revision/latest/scale-to-width-down/128?cb=20261209084332",
     "wiki": "",
     "shell": "Triage",
     "iconShared": true,
-    "iconSource": "https://marathonthegame.fandom.com/wiki/Extended_Field"
+    "iconSource": "https://marathonthegame.fandom.com/wiki/Implants"
   },
   {
     "id": "cores-eyeinthesky",
@@ -741,7 +741,7 @@ window.items = [
     "wiki": "",
     "shell": "Recon",
     "iconShared": true,
-    "iconSource": "https://marathonthegame.fandom.com/wiki/Eye_in_The_Sky"
+    "iconSource": "https://marathonthegame.fandom.com/wiki/Implants"
   },
   {
     "id": "cores-fanofblades",
@@ -749,11 +749,11 @@ window.items = [
     "name": "Fan of Blades",
     "effect": "Hack Kunai throws three kunai in a fan.",
     "source": "https://tauceti.gg/db/cores/fan-of-blades",
-    "icon": "https://static.wikia.nocookie.net/marathonthegame/images/7/72/Gold_Bishop_Core.png/revision/latest/scale-to-width-down/128?cb=20261209084300",
+    "icon": "https://static.wikia.nocookie.net/marathonthegame/images/b/b2/Green_Bishop_Core.png/revision/latest/scale-to-width-down/128?cb=20261209084319",
     "wiki": "",
     "shell": "Bishop",
     "iconShared": true,
-    "iconSource": "https://marathonthegame.fandom.com/wiki/Fan_of_Blades"
+    "iconSource": "https://marathonthegame.fandom.com/wiki/Implants"
   },
   {
     "id": "cores-fieldmedic",
@@ -765,7 +765,7 @@ window.items = [
     "wiki": "",
     "shell": "Triage",
     "iconShared": true,
-    "iconSource": "https://marathonthegame.fandom.com/wiki/Field_Medic"
+    "iconSource": "https://marathonthegame.fandom.com/wiki/Implants"
   },
   {
     "id": "cores-flexweavecasing",
@@ -773,11 +773,11 @@ window.items = [
     "name": "Flexweave Casing",
     "effect": "You move faster and ready your weapons more quickly while invisible.",
     "source": "https://tauceti.gg/db/cores/flexweave-casing",
-    "icon": "https://static.wikia.nocookie.net/marathonthegame/images/c/c7/Blue_Assassin_Core.png/revision/latest/scale-to-width-down/128?cb=20261209084239",
+    "icon": "https://static.wikia.nocookie.net/marathonthegame/images/7/77/Green_Assassin_Core.png/revision/latest/scale-to-width-down/128?cb=20261209084317",
     "wiki": "",
     "shell": "Assassin",
     "iconShared": true,
-    "iconSource": "https://marathonthegame.fandom.com/wiki/Flexweave_Casing"
+    "iconSource": "https://marathonthegame.fandom.com/wiki/Implants"
   },
   {
     "id": "cores-flightresponse",
@@ -785,11 +785,11 @@ window.items = [
     "name": "Flight Response",
     "effect": "While at critical health, your Heat Capacity is increased.",
     "source": "https://tauceti.gg/db/cores/flight-response",
-    "icon": "https://cdn.tauceti.gg/images/1772982936113-pj82l3n8f.webp",
+    "icon": "https://static.wikia.nocookie.net/marathonthegame/images/4/4c/Standard_Core.png/revision/latest/scale-to-width-down/128?cb=20261209084359",
     "wiki": "",
     "shell": "",
     "iconShared": true,
-    "iconSource": "https://tauceti.gg/db/cores/flight-response"
+    "iconSource": "https://marathonthegame.fandom.com/wiki/Implants"
   },
   {
     "id": "cores-freshinstall",
@@ -801,7 +801,7 @@ window.items = [
     "wiki": "",
     "shell": "Triage",
     "iconShared": true,
-    "iconSource": "https://marathonthegame.fandom.com/wiki/Fresh_Install"
+    "iconSource": "https://marathonthegame.fandom.com/wiki/Implants"
   },
   {
     "id": "cores-friendlyface",
@@ -809,11 +809,11 @@ window.items = [
     "name": "Friendly Face",
     "effect": "When your Med-Drone attaches to a crew member, it cleanses any active status effects.",
     "source": "https://tauceti.gg/db/cores/friendly-face",
-    "icon": "https://static.wikia.nocookie.net/marathonthegame/images/3/32/Blue_Triage_Core.png/revision/latest/scale-to-width-down/128?cb=20261209084252",
+    "icon": "https://static.wikia.nocookie.net/marathonthegame/images/4/49/Green_Triage_Core.png/revision/latest/scale-to-width-down/128?cb=20261209084332",
     "wiki": "",
     "shell": "Triage",
     "iconShared": true,
-    "iconSource": "https://marathonthegame.fandom.com/wiki/Friendly_Face"
+    "iconSource": "https://marathonthegame.fandom.com/wiki/Implants"
   },
   {
     "id": "cores-ghostprotocol",
@@ -825,7 +825,7 @@ window.items = [
     "wiki": "",
     "shell": "Assassin",
     "iconShared": true,
-    "iconSource": "https://marathonthegame.fandom.com/wiki/Ghost_Protocol"
+    "iconSource": "https://marathonthegame.fandom.com/wiki/Implants"
   },
   {
     "id": "cores-glasscannon",
@@ -833,11 +833,11 @@ window.items = [
     "name": "Glass Cannon",
     "effect": "When your shield break, you gain a brief burst of increased ability regeneration.",
     "source": "https://tauceti.gg/db/cores/glass-cannon",
-    "icon": "https://cdn.tauceti.gg/images/1772814210698-7yq348s9n.webp",
+    "icon": "https://static.wikia.nocookie.net/marathonthegame/images/4/4c/Standard_Core.png/revision/latest/scale-to-width-down/128?cb=20261209084359",
     "wiki": "",
     "shell": "",
     "iconShared": true,
-    "iconSource": "https://tauceti.gg/db/cores/glass-cannon"
+    "iconSource": "https://marathonthegame.fandom.com/wiki/Implants"
   },
   {
     "id": "cores-greedisgood",
@@ -849,7 +849,7 @@ window.items = [
     "wiki": "",
     "shell": "Thief",
     "iconShared": true,
-    "iconSource": "https://marathonthegame.fandom.com/wiki/Greed_Is_Good"
+    "iconSource": "https://marathonthegame.fandom.com/wiki/Implants"
   },
   {
     "id": "cores-guerrilla",
@@ -857,11 +857,11 @@ window.items = [
     "name": "Guerrilla",
     "effect": "Your Active Camo and Shadow Dive recharge more quickly while in smoke.",
     "source": "https://tauceti.gg/db/cores/guerrilla",
-    "icon": "https://static.wikia.nocookie.net/marathonthegame/images/f/ff/Purple_Assassin_Core.png/revision/latest/scale-to-width-down/128?cb=20261209084336",
+    "icon": "https://static.wikia.nocookie.net/marathonthegame/images/7/77/Green_Assassin_Core.png/revision/latest/scale-to-width-down/128?cb=20261209084317",
     "wiki": "",
     "shell": "Assassin",
     "iconShared": true,
-    "iconSource": "https://marathonthegame.fandom.com/wiki/Guerrilla"
+    "iconSource": "https://marathonthegame.fandom.com/wiki/Implants"
   },
   {
     "id": "cores-heavyordnance",
@@ -873,7 +873,7 @@ window.items = [
     "wiki": "",
     "shell": "Destroyer",
     "iconShared": true,
-    "iconSource": "https://marathonthegame.fandom.com/wiki/Heavy_Ordnance"
+    "iconSource": "https://marathonthegame.fandom.com/wiki/Implants"
   },
   {
     "id": "cores-hideout",
@@ -881,11 +881,11 @@ window.items = [
     "name": "Hideout",
     "effect": "While piloting your Pickpocket Drone, you become invisible.",
     "source": "https://tauceti.gg/db/cores/hideout",
-    "icon": "https://static.wikia.nocookie.net/marathonthegame/images/7/76/Purple_Thief_Core.png/revision/latest/scale-to-width-down/128?cb=20261209084353",
+    "icon": "https://static.wikia.nocookie.net/marathonthegame/images/9/9b/Green_Thief_Core.png/revision/latest/scale-to-width-down/128?cb=20261209084330",
     "wiki": "",
     "shell": "Thief",
     "iconShared": true,
-    "iconSource": "https://marathonthegame.fandom.com/wiki/Hideout"
+    "iconSource": "https://marathonthegame.fandom.com/wiki/Implants"
   },
   {
     "id": "cores-highvoltage",
@@ -897,7 +897,7 @@ window.items = [
     "wiki": "",
     "shell": "Triage",
     "iconShared": true,
-    "iconSource": "https://marathonthegame.fandom.com/wiki/High_Voltage"
+    "iconSource": "https://marathonthegame.fandom.com/wiki/Implants"
   },
   {
     "id": "cores-highoctanepropellant",
@@ -905,11 +905,11 @@ window.items = [
     "name": "High-Octane Propellant",
     "effect": "Your Microjets propel you Further Upward.",
     "source": "https://tauceti.gg/db/cores/high-octane-propellant",
-    "icon": "https://static.wikia.nocookie.net/marathonthegame/images/9/9f/Purple_Vandal_Core.png/revision/latest/scale-to-width-down/128?cb=20261209084357",
+    "icon": "https://static.wikia.nocookie.net/marathonthegame/images/1/16/Green_Vandal_Core.png/revision/latest/scale-to-width-down/128?cb=20261209084334",
     "wiki": "",
-    "shell": "",
+    "shell": "Vandal",
     "iconShared": true,
-    "iconSource": "https://marathonthegame.fandom.com/wiki/High-Octane_Propellant"
+    "iconSource": "https://marathonthegame.fandom.com/wiki/Implants"
   },
   {
     "id": "cores-hitandrun",
@@ -917,11 +917,11 @@ window.items = [
     "name": "Hit and Run",
     "effect": "Striking a target with a melee or knife attack immediately after grappling Hacks them and knocks random loot items from their backpack.",
     "source": "https://tauceti.gg/db/cores/hit-and-run",
-    "icon": "https://static.wikia.nocookie.net/marathonthegame/images/0/08/Blue_Thief_Core.png/revision/latest/scale-to-width-down/128?cb=20261209084250",
+    "icon": "https://static.wikia.nocookie.net/marathonthegame/images/9/9b/Green_Thief_Core.png/revision/latest/scale-to-width-down/128?cb=20261209084330",
     "wiki": "",
     "shell": "Thief",
     "iconShared": true,
-    "iconSource": "https://marathonthegame.fandom.com/wiki/Hit_And_Run"
+    "iconSource": "https://marathonthegame.fandom.com/wiki/Implants"
   },
   {
     "id": "cores-hotpursuit",
@@ -933,7 +933,7 @@ window.items = [
     "wiki": "",
     "shell": "Recon",
     "iconShared": true,
-    "iconSource": "https://marathonthegame.fandom.com/wiki/Hot_Pursuit"
+    "iconSource": "https://marathonthegame.fandom.com/wiki/Implants"
   },
   {
     "id": "cores-hunterkiller",
@@ -941,11 +941,11 @@ window.items = [
     "name": "Hunter//Killer",
     "effect": "Each target pinged by your Echo Pulse briefly grants a stacking bonus to your weapons'equip speed, reload speed, and stability.",
     "source": "https://tauceti.gg/db/cores/hunterkiller",
-    "icon": "https://static.wikia.nocookie.net/marathonthegame/images/5/5f/Blue_Recon_Core.png/revision/latest/scale-to-width-down/128?cb=20261209084246",
+    "icon": "https://static.wikia.nocookie.net/marathonthegame/images/b/b8/Green_Recon_Core.png/revision/latest/scale-to-width-down/128?cb=20261209084323",
     "wiki": "",
-    "shell": "Thief",
+    "shell": "Recon",
     "iconShared": true,
-    "iconSource": "https://marathonthegame.fandom.com/wiki/Hunter//Killer"
+    "iconSource": "https://marathonthegame.fandom.com/wiki/Implants"
   },
   {
     "id": "cores-hypocriticoath",
@@ -953,11 +953,11 @@ window.items = [
     "name": "Hypocritic Oath",
     "effect": "Damaging a hostile with your Reboot+ reduces the cooldown of your next Reboot+.",
     "source": "https://tauceti.gg/db/cores/hypocritic-oath",
-    "icon": "https://static.wikia.nocookie.net/marathonthegame/images/3/32/Blue_Triage_Core.png/revision/latest/scale-to-width-down/128?cb=20261209084252",
+    "icon": "https://static.wikia.nocookie.net/marathonthegame/images/4/49/Green_Triage_Core.png/revision/latest/scale-to-width-down/128?cb=20261209084332",
     "wiki": "",
     "shell": "Triage",
     "iconShared": true,
-    "iconSource": "https://marathonthegame.fandom.com/wiki/Hypocritic_Oath"
+    "iconSource": "https://marathonthegame.fandom.com/wiki/Implants"
   },
   {
     "id": "cores-impactsiphons",
@@ -965,11 +965,11 @@ window.items = [
     "name": "Impact Siphons",
     "effect": "Incoming damage dealt to your Riot Barricade is returned to you as shield energy.",
     "source": "https://tauceti.gg/db/cores/impact-siphons",
-    "icon": "https://static.wikia.nocookie.net/marathonthegame/images/c/c0/Gold_Destoryer_Core.png/revision/latest/scale-to-width-down/128?cb=20261209084302",
+    "icon": "https://static.wikia.nocookie.net/marathonthegame/images/a/a5/Green_Destroyer_Core.png/revision/latest/scale-to-width-down/128?cb=20261209084322",
     "wiki": "",
     "shell": "Destroyer",
     "iconShared": true,
-    "iconSource": "https://marathonthegame.fandom.com/wiki/Impact_Siphons"
+    "iconSource": "https://marathonthegame.fandom.com/wiki/Implants"
   },
   {
     "id": "cores-intakevents",
@@ -977,11 +977,11 @@ window.items = [
     "name": "Intake Vents",
     "effect": "Your Tactical Sprint generates less heat.",
     "source": "https://tauceti.gg/db/cores/intake-vents",
-    "icon": "https://static.wikia.nocookie.net/marathonthegame/images/8/83/Purple_Destroyer_Core.png/revision/latest/scale-to-width-down/128?cb=20261209084340",
+    "icon": "https://static.wikia.nocookie.net/marathonthegame/images/a/a5/Green_Destroyer_Core.png/revision/latest/scale-to-width-down/128?cb=20261209084322",
     "wiki": "",
     "shell": "Destroyer",
     "iconShared": true,
-    "iconSource": "https://marathonthegame.fandom.com/wiki/Intake_Vents"
+    "iconSource": "https://marathonthegame.fandom.com/wiki/Implants"
   },
   {
     "id": "cores-intuition",
@@ -989,11 +989,11 @@ window.items = [
     "name": "Intuition",
     "effect": "Interrogation now triggers upon downing a hostile runner.",
     "source": "https://tauceti.gg/db/cores/intuition",
-    "icon": "https://static.wikia.nocookie.net/marathonthegame/images/3/30/Gold_Recon_Core.png/revision/latest/scale-to-width-down/128?cb=20261209084304",
+    "icon": "https://static.wikia.nocookie.net/marathonthegame/images/b/b8/Green_Recon_Core.png/revision/latest/scale-to-width-down/128?cb=20261209084323",
     "wiki": "",
     "shell": "Recon",
     "iconShared": true,
-    "iconSource": "https://marathonthegame.fandom.com/wiki/Intuition"
+    "iconSource": "https://marathonthegame.fandom.com/wiki/Implants"
   },
   {
     "id": "cores-keeneye",
@@ -1001,11 +1001,11 @@ window.items = [
     "name": "Keen Eye",
     "effect": "Hacking a hostile with your X-Ray Visor extends its duration.",
     "source": "https://tauceti.gg/db/cores/keen-eye",
-    "icon": "https://static.wikia.nocookie.net/marathonthegame/images/0/08/Blue_Thief_Core.png/revision/latest/scale-to-width-down/128?cb=20261209084250",
+    "icon": "https://static.wikia.nocookie.net/marathonthegame/images/9/9b/Green_Thief_Core.png/revision/latest/scale-to-width-down/128?cb=20261209084330",
     "wiki": "",
     "shell": "Thief",
     "iconShared": true,
-    "iconSource": "https://marathonthegame.fandom.com/wiki/Keen_Eye"
+    "iconSource": "https://marathonthegame.fandom.com/wiki/Implants"
   },
   {
     "id": "cores-launchcontrol",
@@ -1017,7 +1017,7 @@ window.items = [
     "wiki": "",
     "shell": "Bishop",
     "iconShared": true,
-    "iconSource": "https://marathonthegame.fandom.com/wiki/Launch_Control"
+    "iconSource": "https://marathonthegame.fandom.com/wiki/Implants"
   },
   {
     "id": "cores-locknload",
@@ -1025,11 +1025,11 @@ window.items = [
     "name": "Lock 'N Load",
     "effect": "Your weapons ready and reload more quickly and receive less flinch from incoming fire.",
     "source": "https://tauceti.gg/db/cores/lock-n-load",
-    "icon": "https://static.wikia.nocookie.net/marathonthegame/images/e/e7/Blue_Destroyer_Core.png/revision/latest/scale-to-width-down/128?cb=20261209084243",
+    "icon": "https://static.wikia.nocookie.net/marathonthegame/images/a/a5/Green_Destroyer_Core.png/revision/latest/scale-to-width-down/128?cb=20261209084322",
     "wiki": "",
     "shell": "Destroyer",
     "iconShared": true,
-    "iconSource": "https://marathonthegame.fandom.com/wiki/Lock_%27N_Load"
+    "iconSource": "https://marathonthegame.fandom.com/wiki/Implants"
   },
   {
     "id": "cores-lowprofile",
@@ -1041,7 +1041,7 @@ window.items = [
     "wiki": "",
     "shell": "Vandal",
     "iconShared": true,
-    "iconSource": "https://marathonthegame.fandom.com/wiki/Low_Profile"
+    "iconSource": "https://marathonthegame.fandom.com/wiki/Implants"
   },
   {
     "id": "cores-mechanizedholsters",
@@ -1049,11 +1049,11 @@ window.items = [
     "name": "Mechanized Holsters",
     "effect": "Your Power Slide reloads your ballistic weapons from reserves and recharges a portion of your volt weapons' current battery.",
     "source": "https://tauceti.gg/db/cores/mechanized-holsters",
-    "icon": "https://static.wikia.nocookie.net/marathonthegame/images/c/c7/Blue_Vandal_Core.png/revision/latest/scale-to-width-down/128?cb=20261209084255",
+    "icon": "https://static.wikia.nocookie.net/marathonthegame/images/1/16/Green_Vandal_Core.png/revision/latest/scale-to-width-down/128?cb=20261209084334",
     "wiki": "",
     "shell": "Vandal",
     "iconShared": true,
-    "iconSource": "https://marathonthegame.fandom.com/wiki/Mechanized_Holsters"
+    "iconSource": "https://marathonthegame.fandom.com/wiki/Implants"
   },
   {
     "id": "cores-microjetefficiencypackage",
@@ -1061,11 +1061,11 @@ window.items = [
     "name": "Microjet Efficiency Package",
     "effect": "Gain an additional charge for your Microjets that generates less heat.",
     "source": "https://tauceti.gg/db/cores/microjet-efficiency-package",
-    "icon": "https://static.wikia.nocookie.net/marathonthegame/images/9/91/Gold_Vandal_Core.png/revision/latest/scale-to-width-down/128?cb=20261209084315",
+    "icon": "https://static.wikia.nocookie.net/marathonthegame/images/1/16/Green_Vandal_Core.png/revision/latest/scale-to-width-down/128?cb=20261209084334",
     "wiki": "",
     "shell": "Vandal",
     "iconShared": true,
-    "iconSource": "https://marathonthegame.fandom.com/wiki/Microjet_Efficiency_Package"
+    "iconSource": "https://marathonthegame.fandom.com/wiki/Implants"
   },
   {
     "id": "cores-minussights",
@@ -1073,11 +1073,11 @@ window.items = [
     "name": "Minus Sights",
     "effect": "After aiming down sights or a short time, you become invisible at the cost of generating heat.",
     "source": "https://tauceti.gg/db/cores/minus-sights",
-    "icon": "https://static.wikia.nocookie.net/marathonthegame/images/b/bc/Gold_Assassin_Core.png/revision/latest/scale-to-width-down/128?cb=20261209084257",
+    "icon": "https://static.wikia.nocookie.net/marathonthegame/images/7/77/Green_Assassin_Core.png/revision/latest/scale-to-width-down/128?cb=20261209084317",
     "wiki": "",
     "shell": "Assassin",
     "iconShared": true,
-    "iconSource": "https://marathonthegame.fandom.com/wiki/Minus_Sights"
+    "iconSource": "https://marathonthegame.fandom.com/wiki/Implants"
   },
   {
     "id": "cores-missilebarrage",
@@ -1085,11 +1085,11 @@ window.items = [
     "name": "Missile Barrage",
     "effect": "Search and Destroy launches an additional missile.",
     "source": "https://tauceti.gg/db/cores/missile-barrage",
-    "icon": "https://static.wikia.nocookie.net/marathonthegame/images/e/e7/Blue_Destroyer_Core.png/revision/latest/scale-to-width-down/128?cb=20261209084243",
+    "icon": "https://static.wikia.nocookie.net/marathonthegame/images/a/a5/Green_Destroyer_Core.png/revision/latest/scale-to-width-down/128?cb=20261209084322",
     "wiki": "",
     "shell": "Destroyer",
     "iconShared": true,
-    "iconSource": "https://marathonthegame.fandom.com/wiki/Missile_Barrage"
+    "iconSource": "https://marathonthegame.fandom.com/wiki/Implants"
   },
   {
     "id": "cores-myrmidon",
@@ -1097,11 +1097,11 @@ window.items = [
     "name": "Myrmidon",
     "effect": "After using your Thruster, your Melee Damage is temporarily increased.",
     "source": "https://tauceti.gg/db/cores/myrmidon",
-    "icon": "https://static.wikia.nocookie.net/marathonthegame/images/e/e7/Blue_Destroyer_Core.png/revision/latest/scale-to-width-down/128?cb=20261209084243",
+    "icon": "https://static.wikia.nocookie.net/marathonthegame/images/a/a5/Green_Destroyer_Core.png/revision/latest/scale-to-width-down/128?cb=20261209084322",
     "wiki": "",
     "shell": "Destroyer",
     "iconShared": true,
-    "iconSource": "https://marathonthegame.fandom.com/wiki/Myrmidon"
+    "iconSource": "https://marathonthegame.fandom.com/wiki/Implants"
   },
   {
     "id": "cores-nogooddeed",
@@ -1109,11 +1109,11 @@ window.items = [
     "name": "No Good Deed",
     "effect": "You receive a burst of healing when your Med-Drone attaches to a crew member.",
     "source": "https://tauceti.gg/db/cores/no-good-deed",
-    "icon": "https://static.wikia.nocookie.net/marathonthegame/images/3/38/Purple_Triage_Core.png/revision/latest/scale-to-width-down/128?cb=20261209084355",
+    "icon": "https://static.wikia.nocookie.net/marathonthegame/images/4/49/Green_Triage_Core.png/revision/latest/scale-to-width-down/128?cb=20261209084332",
     "wiki": "",
     "shell": "Triage",
     "iconShared": true,
-    "iconSource": "https://marathonthegame.fandom.com/wiki/No_Good_Deed"
+    "iconSource": "https://marathonthegame.fandom.com/wiki/Implants"
   },
   {
     "id": "cores-onaroll",
@@ -1125,7 +1125,7 @@ window.items = [
     "wiki": "",
     "shell": "",
     "iconShared": true,
-    "iconSource": "https://marathonthegame.fandom.com/wiki/On_A_Roll"
+    "iconSource": "https://marathonthegame.fandom.com/wiki/Implants"
   },
   {
     "id": "cores-onthetrail",
@@ -1133,11 +1133,11 @@ window.items = [
     "name": "On The Trail",
     "effect": "The trail left by your Stalker Protocol lasts much longer. Defeating hostiles affected by your Stalker Protocol reduces your generated heat.",
     "source": "https://tauceti.gg/db/cores/on-the-trail",
-    "icon": "https://static.wikia.nocookie.net/marathonthegame/images/5/5f/Blue_Recon_Core.png/revision/latest/scale-to-width-down/128?cb=20261209084246",
+    "icon": "https://static.wikia.nocookie.net/marathonthegame/images/b/b8/Green_Recon_Core.png/revision/latest/scale-to-width-down/128?cb=20261209084323",
     "wiki": "",
     "shell": "Recon",
     "iconShared": true,
-    "iconSource": "https://marathonthegame.fandom.com/wiki/On_The_Trail"
+    "iconSource": "https://marathonthegame.fandom.com/wiki/Implants"
   },
   {
     "id": "cores-ounceofprevention",
@@ -1149,7 +1149,7 @@ window.items = [
     "wiki": "",
     "shell": "Triage",
     "iconShared": true,
-    "iconSource": "https://marathonthegame.fandom.com/wiki/Ounce_Of_Prevention"
+    "iconSource": "https://marathonthegame.fandom.com/wiki/Implants"
   },
   {
     "id": "cores-outofdodge",
@@ -1161,7 +1161,7 @@ window.items = [
     "wiki": "",
     "shell": "Vandal",
     "iconShared": true,
-    "iconSource": "https://marathonthegame.fandom.com/wiki/Out_of_Dodge"
+    "iconSource": "https://marathonthegame.fandom.com/wiki/Implants"
   },
   {
     "id": "cores-partnerincrime",
@@ -1169,11 +1169,11 @@ window.items = [
     "name": "Partner in Crime",
     "effect": "While not being piloted, your Pickpocket Drone periodically releases a pulse that pings nearby hostiles.",
     "source": "https://tauceti.gg/db/cores/partner-in-crime",
-    "icon": "https://static.wikia.nocookie.net/marathonthegame/images/7/7a/Gold_Thief_Core.png/revision/latest/scale-to-width-down/128?cb=20261209084310",
+    "icon": "https://static.wikia.nocookie.net/marathonthegame/images/9/9b/Green_Thief_Core.png/revision/latest/scale-to-width-down/128?cb=20261209084330",
     "wiki": "",
     "shell": "Thief",
     "iconShared": true,
-    "iconSource": "https://marathonthegame.fandom.com/wiki/Partner_In_Crime"
+    "iconSource": "https://marathonthegame.fandom.com/wiki/Implants"
   },
   {
     "id": "cores-patience",
@@ -1181,11 +1181,11 @@ window.items = [
     "name": "Patience",
     "effect": "While stationary, your invisibility timer is paused at the cost of generating heat.",
     "source": "https://tauceti.gg/db/cores/patience",
-    "icon": "https://static.wikia.nocookie.net/marathonthegame/images/c/c7/Blue_Assassin_Core.png/revision/latest/scale-to-width-down/128?cb=20261209084239",
+    "icon": "https://static.wikia.nocookie.net/marathonthegame/images/7/77/Green_Assassin_Core.png/revision/latest/scale-to-width-down/128?cb=20261209084317",
     "wiki": "",
     "shell": "Assassin",
     "iconShared": true,
-    "iconSource": "https://marathonthegame.fandom.com/wiki/Patience"
+    "iconSource": "https://marathonthegame.fandom.com/wiki/Implants"
   },
   {
     "id": "cores-phantomstrike",
@@ -1193,11 +1193,11 @@ window.items = [
     "name": "Phantom Strike",
     "effect": "Shadow Step covers slightly more distance.",
     "source": "https://tauceti.gg/db/cores/phantom-strike",
-    "icon": "https://img.gameguidesbox.com/database/marathon/cores/phantom-strike.png",
+    "icon": "https://static.wikia.nocookie.net/marathonthegame/images/7/77/Green_Assassin_Core.png/revision/latest/scale-to-width-down/128?cb=20261209084317",
     "wiki": "",
     "shell": "Assassin",
     "iconShared": true,
-    "iconSource": "https://gameguidesbox.com/marathon/database/"
+    "iconSource": "https://marathonthegame.fandom.com/wiki/Implants"
   },
   {
     "id": "cores-predator",
@@ -1205,11 +1205,11 @@ window.items = [
     "name": "Predator",
     "effect": "Gain increased sprint speed and heat cooldown rate when your Tracker Drone attacks a target. Your Tracker Drone Overheats targets for an increased duration.",
     "source": "https://tauceti.gg/db/cores/predator",
-    "icon": "https://static.wikia.nocookie.net/marathonthegame/images/5/5f/Blue_Recon_Core.png/revision/latest/scale-to-width-down/128?cb=20261209084246",
+    "icon": "https://static.wikia.nocookie.net/marathonthegame/images/b/b8/Green_Recon_Core.png/revision/latest/scale-to-width-down/128?cb=20261209084323",
     "wiki": "",
-    "shell": "",
+    "shell": "Recon",
     "iconShared": true,
-    "iconSource": "https://marathonthegame.fandom.com/wiki/Predator"
+    "iconSource": "https://marathonthegame.fandom.com/wiki/Implants"
   },
   {
     "id": "cores-premiumpackage",
@@ -1217,11 +1217,11 @@ window.items = [
     "name": "Premium Package",
     "effect": "Your Pickpocket Drone has increased lifetime and is more resistant to incoming damage.",
     "source": "https://tauceti.gg/db/cores/premium-package",
-    "icon": "https://static.wikia.nocookie.net/marathonthegame/images/0/08/Blue_Thief_Core.png/revision/latest/scale-to-width-down/128?cb=20261209084250",
+    "icon": "https://static.wikia.nocookie.net/marathonthegame/images/9/9b/Green_Thief_Core.png/revision/latest/scale-to-width-down/128?cb=20261209084330",
     "wiki": "",
     "shell": "Thief",
     "iconShared": true,
-    "iconSource": "https://marathonthegame.fandom.com/wiki/Premium_Package"
+    "iconSource": "https://marathonthegame.fandom.com/wiki/Implants"
   },
   {
     "id": "cores-pulseamplifier",
@@ -1229,11 +1229,11 @@ window.items = [
     "name": "Pulse Amplifier",
     "effect": "Echo Pulse reveals hostiles for a longer duration.",
     "source": "https://tauceti.gg/db/cores/pulse-amplifier",
-    "icon": "https://static.wikia.nocookie.net/marathonthegame/images/9/9c/Purple_Recon_Core.png/revision/latest/scale-to-width-down/128?cb=20261209084343",
+    "icon": "https://static.wikia.nocookie.net/marathonthegame/images/b/b8/Green_Recon_Core.png/revision/latest/scale-to-width-down/128?cb=20261209084323",
     "wiki": "",
     "shell": "Recon",
     "iconShared": true,
-    "iconSource": "https://marathonthegame.fandom.com/wiki/Pulse_Amplifier"
+    "iconSource": "https://marathonthegame.fandom.com/wiki/Implants"
   },
   {
     "id": "cores-restorativeoverflow",
@@ -1245,7 +1245,7 @@ window.items = [
     "wiki": "",
     "shell": "",
     "iconShared": true,
-    "iconSource": "https://marathonthegame.fandom.com/wiki/Restorative_Overflow"
+    "iconSource": "https://marathonthegame.fandom.com/wiki/Implants"
   },
   {
     "id": "cores-reversal",
@@ -1253,11 +1253,11 @@ window.items = [
     "name": "Reversal",
     "effect": "Defeating an Immobilized target heals you over time.",
     "source": "https://tauceti.gg/db/cores/reversal",
-    "icon": "https://static.wikia.nocookie.net/marathonthegame/images/b/bc/Gold_Assassin_Core.png/revision/latest/scale-to-width-down/128?cb=20261209084257",
+    "icon": "https://static.wikia.nocookie.net/marathonthegame/images/7/77/Green_Assassin_Core.png/revision/latest/scale-to-width-down/128?cb=20261209084317",
     "wiki": "",
-    "shell": "",
+    "shell": "Assassin",
     "iconShared": true,
-    "iconSource": "https://marathonthegame.fandom.com/wiki/Cores"
+    "iconSource": "https://marathonthegame.fandom.com/wiki/Implants"
   },
   {
     "id": "cores-safelanding",
@@ -1265,11 +1265,11 @@ window.items = [
     "name": "Safe Landing",
     "effect": "Your Shadow Dive knocks nearby hostiles away when you land and creates a longer-lasting smoke field.",
     "source": "https://tauceti.gg/db/cores/safe-landing",
-    "icon": "https://cdn.tauceti.gg/images/1771014770121-ggo5dukpq.webp",
+    "icon": "https://static.wikia.nocookie.net/marathonthegame/images/7/77/Green_Assassin_Core.png/revision/latest/scale-to-width-down/128?cb=20261209084317",
     "wiki": "",
     "shell": "Assassin",
     "iconShared": true,
-    "iconSource": "https://tauceti.gg/db/cores/safe-landing"
+    "iconSource": "https://marathonthegame.fandom.com/wiki/Implants"
   },
   {
     "id": "cores-safelandings",
@@ -1277,11 +1277,11 @@ window.items = [
     "name": "Safe Landings",
     "effect": "Your Shadow Dive knocks nearby hostiles away when you land and creates a longer-lasting smoke field.",
     "source": "https://tauceti.gg/db/cores/safe-landings",
-    "icon": "https://static.wikia.nocookie.net/marathonthegame/images/c/c7/Blue_Assassin_Core.png/revision/latest/scale-to-width-down/128?cb=20261209084239",
+    "icon": "https://static.wikia.nocookie.net/marathonthegame/images/7/77/Green_Assassin_Core.png/revision/latest/scale-to-width-down/128?cb=20261209084317",
     "wiki": "",
     "shell": "Assassin",
     "iconShared": true,
-    "iconSource": "https://marathonthegame.fandom.com/wiki/Safe_Landings"
+    "iconSource": "https://marathonthegame.fandom.com/wiki/Implants"
   },
   {
     "id": "cores-samaritan",
@@ -1289,11 +1289,11 @@ window.items = [
     "name": "Samaritan",
     "effect": "Sharing a consumable with your Shareware.exe reduces the cooldown of your next Med-Drone.",
     "source": "https://tauceti.gg/db/cores/samaritan",
-    "icon": "https://static.wikia.nocookie.net/marathonthegame/images/9/99/Gold_Triage_Core.png/revision/latest/scale-to-width-down/128?cb=20261209084313",
+    "icon": "https://static.wikia.nocookie.net/marathonthegame/images/4/49/Green_Triage_Core.png/revision/latest/scale-to-width-down/128?cb=20261209084332",
     "wiki": "",
     "shell": "Triage",
     "iconShared": true,
-    "iconSource": "https://marathonthegame.fandom.com/wiki/Samaritan"
+    "iconSource": "https://marathonthegame.fandom.com/wiki/Implants"
   },
   {
     "id": "cores-securityexploit",
@@ -1301,11 +1301,11 @@ window.items = [
     "name": "Security Exploit",
     "effect": "Skewer deals more damage to Hacked targets.",
     "source": "https://tauceti.gg/db/cores/security-exploit",
-    "icon": "https://static.wikia.nocookie.net/marathonthegame/images/7/72/Gold_Bishop_Core.png/revision/latest/scale-to-width-down/128?cb=20261209084300",
+    "icon": "https://static.wikia.nocookie.net/marathonthegame/images/b/b2/Green_Bishop_Core.png/revision/latest/scale-to-width-down/128?cb=20261209084319",
     "wiki": "",
     "shell": "Bishop",
     "iconShared": true,
-    "iconSource": "https://marathonthegame.fandom.com/wiki/Cores"
+    "iconSource": "https://marathonthegame.fandom.com/wiki/Implants"
   },
   {
     "id": "cores-shadowstrike",
@@ -1313,11 +1313,11 @@ window.items = [
     "name": "Shadow Strike",
     "effect": "Your Utility Knife deals greatly increased damage when attacking from invisibility.",
     "source": "https://tauceti.gg/db/cores/shadow-strike",
-    "icon": "https://static.wikia.nocookie.net/marathonthegame/images/b/bc/Gold_Assassin_Core.png/revision/latest/scale-to-width-down/128?cb=20261209084257",
+    "icon": "https://static.wikia.nocookie.net/marathonthegame/images/7/77/Green_Assassin_Core.png/revision/latest/scale-to-width-down/128?cb=20261209084317",
     "wiki": "",
     "shell": "Assassin",
     "iconShared": true,
-    "iconSource": "https://marathonthegame.fandom.com/wiki/Shadow_Strike"
+    "iconSource": "https://marathonthegame.fandom.com/wiki/Implants"
   },
   {
     "id": "cores-silentkiller",
@@ -1325,11 +1325,11 @@ window.items = [
     "name": "Silent Killer",
     "effect": "Melee attacks from behind while cloaked deal massive bonus damage.",
     "source": "https://tauceti.gg/db/cores/silent-killer",
-    "icon": "https://static.wikia.nocookie.net/marathonthegame/images/b/bc/Gold_Assassin_Core.png/revision/latest/scale-to-width-down/128?cb=20261209084257",
+    "icon": "https://static.wikia.nocookie.net/marathonthegame/images/7/77/Green_Assassin_Core.png/revision/latest/scale-to-width-down/128?cb=20261209084317",
     "wiki": "",
     "shell": "Assassin",
     "iconShared": true,
-    "iconSource": "https://marathonthegame.fandom.com/wiki/Silent_Killer"
+    "iconSource": "https://marathonthegame.fandom.com/wiki/Implants"
   },
   {
     "id": "cores-staticcasket",
@@ -1341,7 +1341,7 @@ window.items = [
     "wiki": "",
     "shell": "",
     "iconShared": true,
-    "iconSource": "https://marathonthegame.fandom.com/wiki/Static_Casket"
+    "iconSource": "https://marathonthegame.fandom.com/wiki/Implants"
   },
   {
     "id": "cores-tag",
@@ -1353,7 +1353,7 @@ window.items = [
     "wiki": "",
     "shell": "Vandal",
     "iconShared": true,
-    "iconSource": "https://marathonthegame.fandom.com/wiki/Tag!"
+    "iconSource": "https://marathonthegame.fandom.com/wiki/Implants"
   },
   {
     "id": "cores-thebigscore",
@@ -1361,11 +1361,11 @@ window.items = [
     "name": "The Big Score",
     "effect": "After opening a locked door or container, your Loot Speed stat is temporarily greatly increased.",
     "source": "https://tauceti.gg/db/cores/the-big-score",
-    "icon": "https://cdn.tauceti.gg/images/1772982965560-64keukw2v.webp",
+    "icon": "https://static.wikia.nocookie.net/marathonthegame/images/4/4c/Standard_Core.png/revision/latest/scale-to-width-down/128?cb=20261209084359",
     "wiki": "",
     "shell": "",
     "iconShared": true,
-    "iconSource": "https://tauceti.gg/db/cores/the-big-score"
+    "iconSource": "https://marathonthegame.fandom.com/wiki/Implants"
   },
   {
     "id": "cores-trophyhunter",
@@ -1373,11 +1373,11 @@ window.items = [
     "name": "Trophy Hunter",
     "effect": "Defeating a UESC commander grants tactical and prime ability energy.",
     "source": "https://tauceti.gg/db/cores/trophy-hunter",
-    "icon": "https://img.gameguidesbox.com/database/marathon/cores/trophy-hunter.png",
+    "icon": "https://static.wikia.nocookie.net/marathonthegame/images/4/4c/Standard_Core.png/revision/latest/scale-to-width-down/128?cb=20261209084359",
     "wiki": "",
     "shell": "",
     "iconShared": true,
-    "iconSource": "https://gameguidesbox.com/marathon/database/"
+    "iconSource": "https://marathonthegame.fandom.com/wiki/Implants"
   },
   {
     "id": "cores-vanishingact",
@@ -1385,11 +1385,11 @@ window.items = [
     "name": "Vanishing Act",
     "effect": "Eliminating a hostile with Skewer makes you invisible for a short time.",
     "source": "https://tauceti.gg/db/cores/vanishing-act",
-    "icon": "https://static.wikia.nocookie.net/marathonthegame/images/6/61/Blue_Bishop_Core.png/revision/latest/scale-to-width-down/128?cb=20261209084241",
+    "icon": "https://static.wikia.nocookie.net/marathonthegame/images/b/b2/Green_Bishop_Core.png/revision/latest/scale-to-width-down/128?cb=20261209084319",
     "wiki": "",
     "shell": "Bishop",
     "iconShared": true,
-    "iconSource": "https://marathonthegame.fandom.com/wiki/Vanishing_Act"
+    "iconSource": "https://marathonthegame.fandom.com/wiki/Implants"
   },
   {
     "id": "cores-wellnessbeacon",
@@ -1397,11 +1397,11 @@ window.items = [
     "name": "Wellness Beacon",
     "effect": "While standing near your Defender System, you and your allies use medical items more quickly.",
     "source": "https://tauceti.gg/db/cores/wellness-beacon",
-    "icon": "https://static.wikia.nocookie.net/marathonthegame/images/c/c2/Blue_Sentinel_Core.png/revision/latest/scale-to-width-down/128?cb=20261209084248",
+    "icon": "https://static.wikia.nocookie.net/marathonthegame/images/1/17/Green_Sentinel_Core.png/revision/latest/scale-to-width-down/128?cb=20261209084325",
     "wiki": "",
-    "shell": "",
+    "shell": "Sentinel",
     "iconShared": true,
-    "iconSource": "https://marathonthegame.fandom.com/wiki/Wellness_Beacon"
+    "iconSource": "https://marathonthegame.fandom.com/wiki/Implants"
   },
   {
     "id": "implants-backinaction",

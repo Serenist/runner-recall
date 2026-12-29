@@ -1,6 +1,37 @@
 (() => {
+  // The nine icons share the same 82 x 60 silhouette in the supplied vault capture.
+  const cores = new Map([
+    ["Standard",[94,110]], ["Destroyer",[308,110]], ["Vandal",[522,110]], ["Recon",[736,110]],
+    ["Thief",[94,217]], ["Triage",[308,217]], ["Assassin",[522,217]], ["Sentinel",[736,217]],
+    ["Bishop",[94,324]]
+  ]);
+  function frameCore(img) {
+    const [x,y] = cores.get(img.dataset.core);
+    const left = Math.round((img.offsetWidth-82)/2);
+    const top = Math.round((img.offsetHeight-60)/2);
+    img.style.objectPosition = (left-x)+"px "+(top-y)+"px";
+    img.style.clipPath = 'polygon(' + [
+      [0,22],[10,18],[10,12],[38,0],[40,2],[40,5],[61,11],[70,8],[72,9],[72,22],
+      [82,25],[82,39],[72,43],[72,48],[43,60],[10,51],[10,38],[0,35]
+    ].map(([u,v]) => (left+u)+"px "+(top+v)+"px").join(",") + ')';
+    img.style.scale = Math.min(1.7, img.offsetHeight/94, img.offsetWidth/92);
+  }
   const shape = img => window.itemOutlines?.[img.dataset.outline || img.getAttribute("src")];
   window.loadItemArt = (img, original) => {
+    const type = original.match(/\/(?:Green_)?([A-Za-z]+)_Core\.png\//)?.[1];
+    if (img.dataset.kind === "Cores" && cores.has(type)) {
+      img.dataset.core = type;
+      img.loading = "eager";
+      img.style.cssText = "object-fit:none;padding:0;border:0;clip-path:inset(50%)";
+      img.addEventListener("error", event => {
+        event.stopImmediatePropagation();
+        delete img.dataset.core;
+        img.style.cssText = "";
+        img.src = original;
+      }, {capture:true, once:true});
+      img.src = "core-icons.png";
+      return;
+    }
     const render = window.itemRenders?.[original];
     const native = original.replace(/\/scale-to-width-down\/(?:[56]\d|12[68])(?=\?|$)/, "");
     const preferred = render || native;
@@ -17,6 +48,7 @@
 
   // Center the visible object before applying the hover transform.
   const itemFraming = (img, w, h) => {
+    if (img.dataset.kind === "Cores") return {zoom:1.28, dx:0, dy:-h*.075};
     if (!img.dataset.outline?.includes("_HD.png")) return {zoom:1, dx:0, dy:0};
     const coords = shape(img).match(/\d+/g).map(Number);
     const xs=coords.filter((_,i)=>!(i%2)), ys=coords.filter((_,i)=>i%2);
@@ -29,6 +61,7 @@
     for (const {target} of entries) fit(target);
   });
   function fit(img) {
+    if (img.dataset.core) return frameCore(img);
     const path = shape(img);
     if (!img.offsetWidth || !img.naturalWidth || !path || path === "static") {
       img.style.removeProperty("clip-path");
@@ -56,7 +89,7 @@
   document.addEventListener("load", event => {
     const img = event.target;
     if (!(img instanceof HTMLImageElement) || !img.dataset.kind) return;
-    if (!shape(img) || shape(img) === "static") return;
+    if (!img.dataset.core && (!shape(img) || shape(img) === "static")) return;
     observer.observe(img);
     fit(img);
   }, true);

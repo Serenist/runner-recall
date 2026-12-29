@@ -57,7 +57,7 @@ dialog::backdrop{background:#080c09d8;backdrop-filter:blur(5px)}
 
 
 
-#rarity-filters{margin:12px 0 0}
+#rarity-filters,#slot-filters{margin:12px 0 0}
 #rarity-filters button:not([aria-pressed="true"]){color:var(--rarity,var(--ink))}
 .credit-price{display:inline-flex;align-items:center;gap:6px;flex-wrap:wrap;font-size:.85rem;color:var(--acid);font-weight:700}
 .credit-price img{flex:none}

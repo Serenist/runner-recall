@@ -16,6 +16,8 @@
   let items;
   let loading = false;
   let page = 1;
+  const slots = get("slot-filters");
+  let selectedSlot = "";
   let selectedRarity = "";
 
   function element(tag, value = "", className = "") {
@@ -114,6 +116,7 @@
     const tokens = search.value.toLowerCase().trim().split(/\s+/).filter(Boolean);
     const matches = items.filter(item =>
       (!category.value || item.category === category.value) &&
+      (!selectedSlot || item.subtype === selectedSlot) &&
       (!selectedRarity || item.rarity === selectedRarity) &&
       tokens.every(token => item.searchText.includes(token))
     );
@@ -133,6 +136,10 @@
     for (const button of get("quick-filters").children) {
       button.setAttribute("aria-pressed", String(button.dataset.category === category.value));
     }
+    slots.hidden = category.value !== "Implants";
+    for (const button of slots.children) {
+      button.setAttribute("aria-pressed", String(button.dataset.slot === selectedSlot));
+    }
     for (const button of rarityFilters.children) {
       button.setAttribute("aria-pressed", String(button.dataset.rarity === selectedRarity));
     }
@@ -150,13 +157,20 @@
     render();
   }
 
+  function selectCategory(name) {
+    category.value = name;
+    if (name !== "Implants") selectedSlot = "";
+    if (name === "Weapons" || name === "Unique weapons") selectedRarity = "";
+    resetPage();
+  }
+
   async function loadCatalog() {
     if (items || loading) return;
     loading = true;
     status.textContent = "Loading item database…";
     results.replaceChildren();
     try {
-      const response = await fetch("catalog.json");
+      const response = await fetch("catalog.json?v=slots-1");
       if (!response.ok) throw new Error("Catalog request failed");
       items = (await response.json()).map(item => ({
         ...item,
@@ -172,11 +186,18 @@
         button.addEventListener("click", () => { selectedRarity = name; resetPage(); });
         rarityFilters.append(button);
       }
+      for (const name of ["", "Head", "Torso", "Leg"]) {
+        const button = element("button", name || "All slots");
+        button.type = "button";
+        button.dataset.slot = name;
+        button.addEventListener("click", () => { selectedSlot = name; resetPage(); });
+        slots.append(button);
+      }
       for (const name of featured) {
         const button = element("button", name || "All items");
         button.type = "button";
         button.dataset.category = name;
-        button.addEventListener("click", () => { category.value = name; resetPage(); });
+        button.addEventListener("click", () => selectCategory(name));
         get("quick-filters").append(button);
       }
       render();
@@ -209,9 +230,10 @@
     status.scrollIntoView({ block: "center" });
   }
   search.addEventListener("input", resetPage);
-  for (const field of [category, sort]) field.addEventListener("change", resetPage);
+  category.addEventListener("change", () => selectCategory(category.value));
+  sort.addEventListener("change", resetPage);
   get("catalog-clear").addEventListener("click", () => {
-    search.value = category.value = selectedRarity = "";
+    search.value = category.value = selectedRarity = selectedSlot = "";
     sort.value = "az";
     resetPage();
     search.focus();

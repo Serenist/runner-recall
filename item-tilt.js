@@ -8,25 +8,13 @@
   function pose({img, weapon, width, height, zoom}, x, y) {
     if (weapon) {
       const pivot = width * .32;
-      // The muzzle sits closer to the camera than the stock. Rotate the
-      // whole plane in depth so the sight rolls toward us on a downward sweep.
-      // Undo the starting depth before perspective so a level sweep keeps
-      // exactly the same projected left/right motion as before.
-      const depth = "matrix3d(1,0,-0.25,0, 0,1,0,0, 0,0,1,0, 0,0,0,1)";
-      // Include the original view down onto the top of the receiver.
-      const sightPlane = "matrix3d(1,0,-0.25,0, 0,1,0.24,0, 0,0,1,0, 0,0,0,1)";
-      const flatten = "matrix3d(1,0,0.25,0, 0,1,-0.24,0, 0,0,1,0, 0,0,0,1)";
+      // Preserve horizontal yaw. Apply vertical motion as a rigid rotation
+      // after projection so the top and bottom always move together.
       img.style.transform = [
         `translateX(${pivot}px)`,
-        `rotateZ(${-.45*x}deg)`,
+        `rotateZ(${-1.6*y - .45*x}deg)`,
         `rotateY(${8.1*x}deg)`,
-        depth,
-        `translateX(${-pivot}px)`,
-        `perspective(${width*1.65}px)`,
-        `translateX(${pivot}px)`,
-        flatten,
-        `rotateX(${-10*y}deg)`,
-        sightPlane,
+        "matrix3d(1,0,-0.25,0, 0,1,0,0, 0,0,1,0, 0,0,0,1)",
         `translateX(${-pivot}px)`
       ].join(" ");
     } else {
