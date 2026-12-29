@@ -9,9 +9,7 @@ window.items = [
     "wiki": "https://marathonwiki.org/wiki/weapon-mods/afterburner",
     "shell": "",
     "iconShared": true,
-    "iconSource": "https://marathonthegame.fandom.com/wiki/Afterburner_Deluxe",
-    "iconHd": "https://static.wikia.nocookie.net/marathonthegame/images/2/28/Afterburner_HD.png/revision/latest?cb=20260611081015",
-    "iconOriginal": "https://static.wikia.nocookie.net/marathonthegame/images/e/e2/Blue_Afterburner.png/revision/latest?cb=20261209082534"
+    "iconSource": "https://marathonthegame.fandom.com/wiki/Afterburner_Deluxe"
   },
   {
     "id": "chips-bitspersecond",
@@ -23,9 +21,7 @@ window.items = [
     "wiki": "",
     "shell": "",
     "iconShared": true,
-    "iconSource": "https://marathonthegame.fandom.com/wiki/Bits_Per_Second_Deluxe",
-    "iconHd": "https://static.wikia.nocookie.net/marathonthegame/images/0/05/Bits_Per_Second_HD.png/revision/latest?cb=20260927141831",
-    "iconOriginal": "https://static.wikia.nocookie.net/marathonthegame/images/2/2f/Blue_Bits_Per_Second.png/revision/latest?cb=20261209082536"
+    "iconSource": "https://marathonthegame.fandom.com/wiki/Bits_Per_Second_Deluxe"
   },
   {
     "id": "chips-blueblood",
@@ -37,9 +33,7 @@ window.items = [
     "wiki": "",
     "shell": "",
     "iconShared": true,
-    "iconSource": "https://marathonthegame.fandom.com/wiki/Blue_Blood_Superior",
-    "iconHd": "https://static.wikia.nocookie.net/marathonthegame/images/8/81/Blue_Blood_HD.png/revision/latest?cb=20260513135323",
-    "iconOriginal": "https://static.wikia.nocookie.net/marathonthegame/images/0/07/Purple_Blue_Blood.png/revision/latest?cb=20261209082655"
+    "iconSource": "https://marathonthegame.fandom.com/wiki/Blue_Blood_Superior"
   },
   {
     "id": "chips-bountyhunter",
@@ -51,9 +45,7 @@ window.items = [
     "wiki": "",
     "shell": "",
     "iconShared": true,
-    "iconSource": "https://marathonthegame.fandom.com/wiki/Bounty_Hunter_Enhanced",
-    "iconHd": "https://static.wikia.nocookie.net/marathonthegame/images/d/df/Bounty_Hunter_HD.png/revision/latest?cb=20260710084808",
-    "iconOriginal": "https://static.wikia.nocookie.net/marathonthegame/images/0/04/Green_Bounty_Hunter.png/revision/latest?cb=20261209082608"
+    "iconSource": "https://marathonthegame.fandom.com/wiki/Bounty_Hunter_Enhanced"
   },
   {
     "id": "chips-chaostheory",
@@ -65,9 +57,7 @@ window.items = [
     "wiki": "",
     "shell": "",
     "iconShared": true,
-    "iconSource": "https://marathonthegame.fandom.com/wiki/Chaos_Theory_Enhanced",
-    "iconHd": "https://static.wikia.nocookie.net/marathonthegame/images/1/18/Chaos_Theory_HD.png/revision/latest?cb=20260927194737",
-    "iconOriginal": "https://static.wikia.nocookie.net/marathonthegame/images/f/f7/Green_Chaos_Theory.png/revision/latest?cb=20261209082613"
+    "iconSource": "https://marathonthegame.fandom.com/wiki/Chaos_Theory_Enhanced"
   },
   {
     "id": "chips-cloudborn",
@@ -79,9 +69,7 @@ window.items = [
     "wiki": "",
     "shell": "",
     "iconShared": true,
-    "iconSource": "https://marathonthegame.fandom.com/wiki/Cloudborn_Enhanced",
-    "iconHd": "https://static.wikia.nocookie.net/marathonthegame/images/8/8a/Cloudborn_HD.png/revision/latest?cb=20260927141846",
-    "iconOriginal": "https://static.wikia.nocookie.net/marathonthegame/images/5/5f/Green_Cloudborn.png/revision/latest?cb=20261209082616"
+    "iconSource": "https://marathonthegame.fandom.com/wiki/Cloudborn_Enhanced"
   },
   {
     "id": "chips-eyesonfire",
@@ -93,9 +81,7 @@ window.items = [
     "wiki": "",
     "shell": "",
     "iconShared": true,
-    "iconSource": "https://marathonthegame.fandom.com/wiki/Eyes_on_Fire_Enhanced",
-    "iconHd": "https://static.wikia.nocookie.net/marathonthegame/images/b/b5/Eyes_on_Fire_HD.png/revision/latest?cb=20260927194741",
-    "iconOriginal": "https://static.wikia.nocookie.net/marathonthegame/images/f/fe/Green_Eyes_On_Fire.png/revision/latest?cb=20261209082623"
+    "iconSource": "https://marathonthegame.fandom.com/wiki/Eyes_on_Fire_Enhanced"
   },
   {
     "id": "chips-flashdrawchip",
@@ -119,9 +105,7 @@ window.items = [
     "wiki": "",
     "shell": "",
     "iconShared": true,
-    "iconSource": "https://marathonthegame.fandom.com/wiki/Insomniac_Standard",
-    "iconHd": "https://static.wikia.nocookie.net/marathonthegame/images/f/f4/Insomniac_HD.png/revision/latest?cb=20261002235711",
-    "iconOriginal": "https://static.wikia.nocookie.net/marathonthegame/images/f/f7/Grey_Insomniac.png/revision/latest?cb=20261209082646"
+    "iconSource": "https://marathonthegame.fandom.com/wiki/Insomniac_Standard"
   },
   {
     "id": "chips-insurrection",
@@ -133,9 +117,7 @@ window.items = [
     "wiki": "",
     "shell": "",
     "iconShared": true,
-    "iconSource": "https://marathonthegame.fandom.com/wiki/Insurrection_Enhanced",
-    "iconHd": "https://static.wikia.nocookie.net/marathonthegame/images/7/70/Insurrection_HD.png/revision/latest?cb=20260927141810",
-    "iconOriginal": "https://static.wikia.nocookie.net/marathonthegame/images/0/0e/Green_Insurrection.png/revision/latest?cb=20261209082628"
+    "iconSource": "https://marathonthegame.fandom.com/wiki/Insurrection_Enhanced"
   },
   {
     "id": "chips-keenscoutchip",
@@ -159,9 +141,7 @@ window.items = [
     "wiki": "",
     "shell": "",
     "iconShared": true,
-    "iconSource": "https://marathonthegame.fandom.com/wiki/Keyboard_Warrior_Enhanced",
-    "iconHd": "https://static.wikia.nocookie.net/marathonthegame/images/7/79/Keyboard_Warrior_HD.png/revision/latest?cb=20260927225409",
-    "iconOriginal": "https://static.wikia.nocookie.net/marathonthegame/images/9/9b/Green_Keyboard_Warrior.png/revision/latest?cb=20261209082630"
+    "iconSource": "https://marathonthegame.fandom.com/wiki/Keyboard_Warrior_Enhanced"
   },
   {
     "id": "chips-lastresort",
@@ -173,9 +153,7 @@ window.items = [
     "wiki": "",
     "shell": "",
     "iconShared": true,
-    "iconSource": "https://marathonthegame.fandom.com/wiki/Last_Resort_Deluxe",
-    "iconHd": "https://static.wikia.nocookie.net/marathonthegame/images/0/09/Last_Resort_HD.png/revision/latest?cb=20260729054940",
-    "iconOriginal": "https://static.wikia.nocookie.net/marathonthegame/images/a/ac/Blue_Last_Resort.png/revision/latest?cb=20261209082544"
+    "iconSource": "https://marathonthegame.fandom.com/wiki/Last_Resort_Deluxe"
   },
   {
     "id": "chips-motionsensechip",
@@ -199,9 +177,7 @@ window.items = [
     "wiki": "",
     "shell": "",
     "iconShared": true,
-    "iconSource": "https://marathonthegame.fandom.com/wiki/Ornithologist_Enhanced",
-    "iconHd": "https://static.wikia.nocookie.net/marathonthegame/images/f/f6/Ornithologist_HD.png/revision/latest?cb=20260429144339",
-    "iconOriginal": "https://static.wikia.nocookie.net/marathonthegame/images/a/a4/Green_Ornithologist.png/revision/latest?cb=20261209082633"
+    "iconSource": "https://marathonthegame.fandom.com/wiki/Ornithologist_Enhanced"
   },
   {
     "id": "chips-punishment",
@@ -213,9 +189,7 @@ window.items = [
     "wiki": "",
     "shell": "",
     "iconShared": true,
-    "iconSource": "https://marathonthegame.fandom.com/wiki/Punishment_Superior",
-    "iconHd": "https://static.wikia.nocookie.net/marathonthegame/images/d/da/Punishment_HD.png/revision/latest?cb=20261206140524",
-    "iconOriginal": "https://static.wikia.nocookie.net/marathonthegame/images/1/17/Purple_Punishment.png/revision/latest?cb=20261209082713"
+    "iconSource": "https://marathonthegame.fandom.com/wiki/Punishment_Superior"
   },
   {
     "id": "chips-rocketstart",
@@ -227,9 +201,7 @@ window.items = [
     "wiki": "",
     "shell": "",
     "iconShared": true,
-    "iconSource": "https://marathonthegame.fandom.com/wiki/Rocket_Start_Deluxe",
-    "iconHd": "https://static.wikia.nocookie.net/marathonthegame/images/0/0a/Rocket_Start_HD.png/revision/latest?cb=20260927141912",
-    "iconOriginal": "https://static.wikia.nocookie.net/marathonthegame/images/c/c6/Blue_Rocket_Start.png/revision/latest?cb=20261209082551"
+    "iconSource": "https://marathonthegame.fandom.com/wiki/Rocket_Start_Deluxe"
   },
   {
     "id": "chips-slipprotocol",
@@ -241,9 +213,7 @@ window.items = [
     "wiki": "",
     "shell": "",
     "iconShared": true,
-    "iconSource": "https://marathonthegame.fandom.com/wiki/Slip_Protocol_Deluxe",
-    "iconHd": "https://static.wikia.nocookie.net/marathonthegame/images/2/2b/Slip_Protocol_HD.png/revision/latest?cb=20260927141907",
-    "iconOriginal": "https://static.wikia.nocookie.net/marathonthegame/images/3/35/Blue_Slip_Protocol.png/revision/latest?cb=20261209082557"
+    "iconSource": "https://marathonthegame.fandom.com/wiki/Slip_Protocol_Deluxe"
   },
   {
     "id": "chips-stackoverflow",
@@ -255,9 +225,7 @@ window.items = [
     "wiki": "",
     "shell": "",
     "iconShared": true,
-    "iconSource": "https://marathonthegame.fandom.com/wiki/Stack_Overflow_Superior",
-    "iconHd": "https://static.wikia.nocookie.net/marathonthegame/images/a/a7/Stack_Overflow_HD.png/revision/latest?cb=20261224055529",
-    "iconOriginal": "https://static.wikia.nocookie.net/marathonthegame/images/f/f3/Purple_Stack_Overflow.png/revision/latest?cb=20261209082719"
+    "iconSource": "https://marathonthegame.fandom.com/wiki/Stack_Overflow_Superior"
   },
   {
     "id": "chips-swarmdirective",
@@ -269,9 +237,7 @@ window.items = [
     "wiki": "",
     "shell": "",
     "iconShared": true,
-    "iconSource": "https://marathonthegame.fandom.com/wiki/Swarm_Directive_Enhanced",
-    "iconHd": "https://static.wikia.nocookie.net/marathonthegame/images/3/38/Swarm_Directive_HD.png/revision/latest?cb=20261002235838",
-    "iconOriginal": "https://static.wikia.nocookie.net/marathonthegame/images/4/40/Green_Swarm_Directive.png/revision/latest?cb=20261209082635"
+    "iconSource": "https://marathonthegame.fandom.com/wiki/Swarm_Directive_Enhanced"
   },
   {
     "id": "chips-testament",
@@ -283,9 +249,7 @@ window.items = [
     "wiki": "",
     "shell": "",
     "iconShared": true,
-    "iconSource": "https://marathonthegame.fandom.com/wiki/Testament_Superior",
-    "iconHd": "https://static.wikia.nocookie.net/marathonthegame/images/0/0a/Testament_HD.png/revision/latest?cb=20261224055552",
-    "iconOriginal": "https://static.wikia.nocookie.net/marathonthegame/images/0/0e/Purple_Testament.png/revision/latest?cb=20261209082721"
+    "iconSource": "https://marathonthegame.fandom.com/wiki/Testament_Superior"
   },
   {
     "id": "chips-torchbug",
@@ -297,9 +261,7 @@ window.items = [
     "wiki": "https://marathonwiki.org/wiki/weapon-mods/torch-bug",
     "shell": "",
     "iconShared": true,
-    "iconSource": "https://marathonthegame.fandom.com/wiki/Torch_Bug_Deluxe",
-    "iconHd": "https://static.wikia.nocookie.net/marathonthegame/images/6/6f/Torch_Bug_HD.png/revision/latest?cb=20260927141827",
-    "iconOriginal": "https://static.wikia.nocookie.net/marathonthegame/images/a/a8/Blue_Torch_Bug.png/revision/latest?cb=20261209082601"
+    "iconSource": "https://marathonthegame.fandom.com/wiki/Torch_Bug_Deluxe"
   },
   {
     "id": "chips-triggerdiscipline",
@@ -311,9 +273,7 @@ window.items = [
     "wiki": "",
     "shell": "",
     "iconShared": true,
-    "iconSource": "https://marathonthegame.fandom.com/wiki/Trigger_Discipline_Deluxe",
-    "iconHd": "https://static.wikia.nocookie.net/marathonthegame/images/1/1a/Trigger_Discipline_HD.png/revision/latest?cb=20260429130729",
-    "iconOriginal": "https://static.wikia.nocookie.net/marathonthegame/images/e/e6/Blue_Trigger_Discipline.png/revision/latest?cb=20261209082602"
+    "iconSource": "https://marathonthegame.fandom.com/wiki/Trigger_Discipline_Deluxe"
   },
   {
     "id": "cores-adaptivebarrier",
@@ -325,8 +285,7 @@ window.items = [
     "wiki": "",
     "shell": "Destroyer",
     "iconShared": true,
-    "iconSource": "https://marathonthegame.fandom.com/wiki/Adaptive_Barrier",
-    "iconOriginal": "https://static.wikia.nocookie.net/marathonthegame/images/8/83/Purple_Destroyer_Core.png/revision/latest?cb=20261209084340"
+    "iconSource": "https://marathonthegame.fandom.com/wiki/Adaptive_Barrier"
   },
   {
     "id": "cores-adrenalcore",
@@ -338,8 +297,7 @@ window.items = [
     "wiki": "",
     "shell": "Vandal",
     "iconShared": true,
-    "iconSource": "https://marathonthegame.fandom.com/wiki/Adrenal_Core",
-    "iconOriginal": "https://static.wikia.nocookie.net/marathonthegame/images/9/9f/Purple_Vandal_Core.png/revision/latest?cb=20261209084357"
+    "iconSource": "https://marathonthegame.fandom.com/wiki/Adrenal_Core"
   },
   {
     "id": "cores-adrenalinerush",
@@ -351,8 +309,7 @@ window.items = [
     "wiki": "",
     "shell": "Vandal",
     "iconShared": true,
-    "iconSource": "https://marathonthegame.fandom.com/wiki/Adrenaline_Rush",
-    "iconOriginal": "https://static.wikia.nocookie.net/marathonthegame/images/1/16/Green_Vandal_Core.png/revision/latest?cb=20261209084334"
+    "iconSource": "https://marathonthegame.fandom.com/wiki/Adrenaline_Rush"
   },
   {
     "id": "cores-advancedtracking",
@@ -376,8 +333,7 @@ window.items = [
     "wiki": "",
     "shell": "Bishop",
     "iconShared": true,
-    "iconSource": "https://marathonthegame.fandom.com/wiki/Airborne_Assault",
-    "iconOriginal": "https://static.wikia.nocookie.net/marathonthegame/images/6/61/Blue_Bishop_Core.png/revision/latest?cb=20261209084241"
+    "iconSource": "https://marathonthegame.fandom.com/wiki/Airborne_Assault"
   },
   {
     "id": "cores-anklebreaker",
@@ -389,8 +345,7 @@ window.items = [
     "wiki": "",
     "shell": "Destroyer",
     "iconShared": true,
-    "iconSource": "https://marathonthegame.fandom.com/wiki/Ankle_Breaker",
-    "iconOriginal": "https://static.wikia.nocookie.net/marathonthegame/images/e/e7/Blue_Destroyer_Core.png/revision/latest?cb=20261209084243"
+    "iconSource": "https://marathonthegame.fandom.com/wiki/Ankle_Breaker"
   },
   {
     "id": "cores-badcop",
@@ -402,8 +357,7 @@ window.items = [
     "wiki": "",
     "shell": "Recon",
     "iconShared": true,
-    "iconSource": "https://marathonthegame.fandom.com/wiki/Bad_Cop",
-    "iconOriginal": "https://static.wikia.nocookie.net/marathonthegame/images/b/b8/Green_Recon_Core.png/revision/latest?cb=20261209084323"
+    "iconSource": "https://marathonthegame.fandom.com/wiki/Bad_Cop"
   },
   {
     "id": "cores-blastoff",
@@ -415,8 +369,7 @@ window.items = [
     "wiki": "",
     "shell": "Vandal",
     "iconShared": true,
-    "iconSource": "https://marathonthegame.fandom.com/wiki/Blast_Off",
-    "iconOriginal": "https://static.wikia.nocookie.net/marathonthegame/images/c/c7/Blue_Vandal_Core.png/revision/latest?cb=20261209084255"
+    "iconSource": "https://marathonthegame.fandom.com/wiki/Blast_Off"
   },
   {
     "id": "cores-bombardier",
@@ -428,8 +381,7 @@ window.items = [
     "wiki": "",
     "shell": "Destroyer",
     "iconShared": true,
-    "iconSource": "https://marathonthegame.fandom.com/wiki/Bombardier",
-    "iconOriginal": "https://static.wikia.nocookie.net/marathonthegame/images/a/a5/Green_Destroyer_Core.png/revision/latest?cb=20261209084322"
+    "iconSource": "https://marathonthegame.fandom.com/wiki/Bombardier"
   },
   {
     "id": "cores-bombingrun",
@@ -441,8 +393,7 @@ window.items = [
     "wiki": "",
     "shell": "Destroyer",
     "iconShared": true,
-    "iconSource": "https://marathonthegame.fandom.com/wiki/Bombing_Run",
-    "iconOriginal": "https://static.wikia.nocookie.net/marathonthegame/images/a/a5/Green_Destroyer_Core.png/revision/latest?cb=20261209084322"
+    "iconSource": "https://marathonthegame.fandom.com/wiki/Bombing_Run"
   },
   {
     "id": "cores-botique",
@@ -466,8 +417,7 @@ window.items = [
     "wiki": "",
     "shell": "Thief",
     "iconShared": true,
-    "iconSource": "https://marathonthegame.fandom.com/wiki/Break_and_Enter",
-    "iconOriginal": "https://static.wikia.nocookie.net/marathonthegame/images/7/7a/Gold_Thief_Core.png/revision/latest?cb=20261209084310"
+    "iconSource": "https://marathonthegame.fandom.com/wiki/Break_and_Enter"
   },
   {
     "id": "cores-breathingspace",
@@ -479,8 +429,7 @@ window.items = [
     "wiki": "",
     "shell": "Assassin",
     "iconShared": true,
-    "iconSource": "https://marathonthegame.fandom.com/wiki/Breathing_Space",
-    "iconOriginal": "https://static.wikia.nocookie.net/marathonthegame/images/7/77/Green_Assassin_Core.png/revision/latest?cb=20261209084317"
+    "iconSource": "https://marathonthegame.fandom.com/wiki/Breathing_Space"
   },
   {
     "id": "cores-bullrush",
@@ -492,8 +441,7 @@ window.items = [
     "wiki": "",
     "shell": "Destroyer",
     "iconShared": true,
-    "iconSource": "https://marathonthegame.fandom.com/wiki/Bullrush",
-    "iconOriginal": "https://static.wikia.nocookie.net/marathonthegame/images/8/83/Purple_Destroyer_Core.png/revision/latest?cb=20261209084340"
+    "iconSource": "https://marathonthegame.fandom.com/wiki/Bullrush"
   },
   {
     "id": "cores-callingcard",
@@ -505,8 +453,7 @@ window.items = [
     "wiki": "",
     "shell": "Vandal",
     "iconShared": true,
-    "iconSource": "https://marathonthegame.fandom.com/wiki/Calling_Card",
-    "iconOriginal": "https://static.wikia.nocookie.net/marathonthegame/images/9/91/Gold_Vandal_Core.png/revision/latest?cb=20261209084315"
+    "iconSource": "https://marathonthegame.fandom.com/wiki/Calling_Card"
   },
   {
     "id": "cores-casethejoint",
@@ -518,8 +465,7 @@ window.items = [
     "wiki": "",
     "shell": "Thief",
     "iconShared": true,
-    "iconSource": "https://marathonthegame.fandom.com/wiki/Case_The_Joint",
-    "iconOriginal": "https://static.wikia.nocookie.net/marathonthegame/images/7/76/Purple_Thief_Core.png/revision/latest?cb=20261209084353"
+    "iconSource": "https://marathonthegame.fandom.com/wiki/Case_The_Joint"
   },
   {
     "id": "cores-cashflow",
@@ -543,8 +489,7 @@ window.items = [
     "wiki": "",
     "shell": "Assassin",
     "iconShared": true,
-    "iconSource": "https://marathonthegame.fandom.com/wiki/Cloak_and_Dagger",
-    "iconOriginal": "https://static.wikia.nocookie.net/marathonthegame/images/f/ff/Purple_Assassin_Core.png/revision/latest?cb=20261209084336"
+    "iconSource": "https://marathonthegame.fandom.com/wiki/Cloak_and_Dagger"
   },
   {
     "id": "cores-closeandpersonal",
@@ -568,8 +513,7 @@ window.items = [
     "wiki": "",
     "shell": "Recon",
     "iconShared": true,
-    "iconSource": "https://marathonthegame.fandom.com/wiki/Cluster_Payload",
-    "iconOriginal": "https://static.wikia.nocookie.net/marathonthegame/images/9/9c/Purple_Recon_Core.png/revision/latest?cb=20261209084343"
+    "iconSource": "https://marathonthegame.fandom.com/wiki/Cluster_Payload"
   },
   {
     "id": "cores-combatmedic",
@@ -581,8 +525,7 @@ window.items = [
     "wiki": "",
     "shell": "Triage",
     "iconShared": true,
-    "iconSource": "https://marathonthegame.fandom.com/wiki/Combat_Medic",
-    "iconOriginal": "https://static.wikia.nocookie.net/marathonthegame/images/3/32/Blue_Triage_Core.png/revision/latest?cb=20261209084252"
+    "iconSource": "https://marathonthegame.fandom.com/wiki/Combat_Medic"
   },
   {
     "id": "cores-communalcleanse",
@@ -594,9 +537,7 @@ window.items = [
     "wiki": "",
     "shell": "",
     "iconShared": true,
-    "iconSource": "https://marathonthegame.fandom.com/wiki/Communal_Cleanse",
-    "iconHd": "https://static.wikia.nocookie.net/marathonthegame/images/7/7d/Standard_Core_HD.png/revision/latest?cb=20261113191514",
-    "iconOriginal": "https://static.wikia.nocookie.net/marathonthegame/images/4/4c/Standard_Core.png/revision/latest?cb=20261209084359"
+    "iconSource": "https://marathonthegame.fandom.com/wiki/Communal_Cleanse"
   },
   {
     "id": "cores-complexgeometry",
@@ -608,8 +549,7 @@ window.items = [
     "wiki": "",
     "shell": "Bishop",
     "iconShared": true,
-    "iconSource": "https://marathonthegame.fandom.com/wiki/Complex_Geometry",
-    "iconOriginal": "https://static.wikia.nocookie.net/marathonthegame/images/0/0c/Purple_Bishop_Core.png/revision/latest?cb=20261209084338"
+    "iconSource": "https://marathonthegame.fandom.com/wiki/Complex_Geometry"
   },
   {
     "id": "cores-counterattack",
@@ -621,8 +561,7 @@ window.items = [
     "wiki": "",
     "shell": "Destroyer",
     "iconShared": true,
-    "iconSource": "https://marathonthegame.fandom.com/wiki/Counterattack",
-    "iconOriginal": "https://static.wikia.nocookie.net/marathonthegame/images/c/c0/Gold_Destoryer_Core.png/revision/latest?cb=20261209084302"
+    "iconSource": "https://marathonthegame.fandom.com/wiki/Counterattack"
   },
   {
     "id": "cores-crimespree",
@@ -634,8 +573,7 @@ window.items = [
     "wiki": "",
     "shell": "Thief",
     "iconShared": true,
-    "iconSource": "https://marathonthegame.fandom.com/wiki/Crime_Spree",
-    "iconOriginal": "https://static.wikia.nocookie.net/marathonthegame/images/9/9b/Green_Thief_Core.png/revision/latest?cb=20261209084330"
+    "iconSource": "https://marathonthegame.fandom.com/wiki/Crime_Spree"
   },
   {
     "id": "cores-cuttothechase",
@@ -647,8 +585,7 @@ window.items = [
     "wiki": "",
     "shell": "Vandal",
     "iconShared": true,
-    "iconSource": "https://marathonthegame.fandom.com/wiki/Cut_To_The_Chase",
-    "iconOriginal": "https://static.wikia.nocookie.net/marathonthegame/images/c/c7/Blue_Vandal_Core.png/revision/latest?cb=20261209084255"
+    "iconSource": "https://marathonthegame.fandom.com/wiki/Cut_To_The_Chase"
   },
   {
     "id": "cores-dataminer",
@@ -660,8 +597,7 @@ window.items = [
     "wiki": "",
     "shell": "Bishop",
     "iconShared": true,
-    "iconSource": "https://marathonthegame.fandom.com/wiki/Data_Miner",
-    "iconOriginal": "https://static.wikia.nocookie.net/marathonthegame/images/6/61/Blue_Bishop_Core.png/revision/latest?cb=20261209084241"
+    "iconSource": "https://marathonthegame.fandom.com/wiki/Data_Miner"
   },
   {
     "id": "cores-doubleedgedsword",
@@ -673,8 +609,7 @@ window.items = [
     "wiki": "",
     "shell": "Bishop",
     "iconShared": true,
-    "iconSource": "https://marathonthegame.fandom.com/wiki/Double_Edged_Sword",
-    "iconOriginal": "https://static.wikia.nocookie.net/marathonthegame/images/7/72/Gold_Bishop_Core.png/revision/latest?cb=20261209084300"
+    "iconSource": "https://marathonthegame.fandom.com/wiki/Double_Edged_Sword"
   },
   {
     "id": "cores-downforce",
@@ -686,8 +621,7 @@ window.items = [
     "wiki": "",
     "shell": "Bishop",
     "iconShared": true,
-    "iconSource": "https://marathonthegame.fandom.com/wiki/Downforce",
-    "iconOriginal": "https://static.wikia.nocookie.net/marathonthegame/images/0/0c/Purple_Bishop_Core.png/revision/latest?cb=20261209084338"
+    "iconSource": "https://marathonthegame.fandom.com/wiki/Downforce"
   },
   {
     "id": "cores-earlywarningsystem",
@@ -699,8 +633,7 @@ window.items = [
     "wiki": "",
     "shell": "Recon",
     "iconShared": true,
-    "iconSource": "https://marathonthegame.fandom.com/wiki/Early_Warning_System",
-    "iconOriginal": "https://static.wikia.nocookie.net/marathonthegame/images/3/30/Gold_Recon_Core.png/revision/latest?cb=20261209084304"
+    "iconSource": "https://marathonthegame.fandom.com/wiki/Early_Warning_System"
   },
   {
     "id": "cores-echochamber",
@@ -712,8 +645,7 @@ window.items = [
     "wiki": "",
     "shell": "Recon",
     "iconShared": true,
-    "iconSource": "https://marathonthegame.fandom.com/wiki/Echo_Chamber",
-    "iconOriginal": "https://static.wikia.nocookie.net/marathonthegame/images/9/9c/Purple_Recon_Core.png/revision/latest?cb=20261209084343"
+    "iconSource": "https://marathonthegame.fandom.com/wiki/Echo_Chamber"
   },
   {
     "id": "cores-electronrecapturesinks",
@@ -725,8 +657,7 @@ window.items = [
     "wiki": "",
     "shell": "Triage",
     "iconShared": true,
-    "iconSource": "https://marathonthegame.fandom.com/wiki/Electron_Recapture_Sinks",
-    "iconOriginal": "https://static.wikia.nocookie.net/marathonthegame/images/3/32/Blue_Triage_Core.png/revision/latest?cb=20261209084252"
+    "iconSource": "https://marathonthegame.fandom.com/wiki/Electron_Recapture_Sinks"
   },
   {
     "id": "cores-eminentdomain",
@@ -738,8 +669,7 @@ window.items = [
     "wiki": "",
     "shell": "",
     "iconShared": true,
-    "iconSource": "https://marathonthegame.fandom.com/wiki/Eminent_Domain",
-    "iconOriginal": "https://static.wikia.nocookie.net/marathonthegame/images/f/fe/Gold_Sentinel_Core.png/revision/latest?cb=20261209084307"
+    "iconSource": "https://marathonthegame.fandom.com/wiki/Eminent_Domain"
   },
   {
     "id": "cores-exhaustcontrol",
@@ -751,8 +681,7 @@ window.items = [
     "wiki": "",
     "shell": "Bishop",
     "iconShared": true,
-    "iconSource": "https://marathonthegame.fandom.com/wiki/Exhaust_Control",
-    "iconOriginal": "https://static.wikia.nocookie.net/marathonthegame/images/b/b2/Green_Bishop_Core.png/revision/latest?cb=20261209084319"
+    "iconSource": "https://marathonthegame.fandom.com/wiki/Exhaust_Control"
   },
   {
     "id": "cores-explosivepayload",
@@ -764,8 +693,7 @@ window.items = [
     "wiki": "",
     "shell": "Destroyer",
     "iconShared": true,
-    "iconSource": "https://marathonthegame.fandom.com/wiki/Explosive_Payload",
-    "iconOriginal": "https://static.wikia.nocookie.net/marathonthegame/images/a/a5/Green_Destroyer_Core.png/revision/latest?cb=20261209084322"
+    "iconSource": "https://marathonthegame.fandom.com/wiki/Explosive_Payload"
   },
   {
     "id": "cores-extendedamp",
@@ -789,8 +717,7 @@ window.items = [
     "wiki": "",
     "shell": "Thief",
     "iconShared": true,
-    "iconSource": "https://marathonthegame.fandom.com/wiki/Extended_Battery",
-    "iconOriginal": "https://static.wikia.nocookie.net/marathonthegame/images/7/76/Purple_Thief_Core.png/revision/latest?cb=20261209084353"
+    "iconSource": "https://marathonthegame.fandom.com/wiki/Extended_Battery"
   },
   {
     "id": "cores-extendedfield",
@@ -802,8 +729,7 @@ window.items = [
     "wiki": "",
     "shell": "Triage",
     "iconShared": true,
-    "iconSource": "https://marathonthegame.fandom.com/wiki/Extended_Field",
-    "iconOriginal": "https://static.wikia.nocookie.net/marathonthegame/images/3/38/Purple_Triage_Core.png/revision/latest?cb=20261209084355"
+    "iconSource": "https://marathonthegame.fandom.com/wiki/Extended_Field"
   },
   {
     "id": "cores-eyeinthesky",
@@ -815,8 +741,7 @@ window.items = [
     "wiki": "",
     "shell": "Recon",
     "iconShared": true,
-    "iconSource": "https://marathonthegame.fandom.com/wiki/Eye_in_The_Sky",
-    "iconOriginal": "https://static.wikia.nocookie.net/marathonthegame/images/b/b8/Green_Recon_Core.png/revision/latest?cb=20261209084323"
+    "iconSource": "https://marathonthegame.fandom.com/wiki/Eye_in_The_Sky"
   },
   {
     "id": "cores-fanofblades",
@@ -828,8 +753,7 @@ window.items = [
     "wiki": "",
     "shell": "Bishop",
     "iconShared": true,
-    "iconSource": "https://marathonthegame.fandom.com/wiki/Fan_of_Blades",
-    "iconOriginal": "https://static.wikia.nocookie.net/marathonthegame/images/7/72/Gold_Bishop_Core.png/revision/latest?cb=20261209084300"
+    "iconSource": "https://marathonthegame.fandom.com/wiki/Fan_of_Blades"
   },
   {
     "id": "cores-fieldmedic",
@@ -841,8 +765,7 @@ window.items = [
     "wiki": "",
     "shell": "Triage",
     "iconShared": true,
-    "iconSource": "https://marathonthegame.fandom.com/wiki/Field_Medic",
-    "iconOriginal": "https://static.wikia.nocookie.net/marathonthegame/images/4/49/Green_Triage_Core.png/revision/latest?cb=20261209084332"
+    "iconSource": "https://marathonthegame.fandom.com/wiki/Field_Medic"
   },
   {
     "id": "cores-flexweavecasing",
@@ -854,8 +777,7 @@ window.items = [
     "wiki": "",
     "shell": "Assassin",
     "iconShared": true,
-    "iconSource": "https://marathonthegame.fandom.com/wiki/Flexweave_Casing",
-    "iconOriginal": "https://static.wikia.nocookie.net/marathonthegame/images/c/c7/Blue_Assassin_Core.png/revision/latest?cb=20261209084239"
+    "iconSource": "https://marathonthegame.fandom.com/wiki/Flexweave_Casing"
   },
   {
     "id": "cores-flightresponse",
@@ -879,8 +801,7 @@ window.items = [
     "wiki": "",
     "shell": "Triage",
     "iconShared": true,
-    "iconSource": "https://marathonthegame.fandom.com/wiki/Fresh_Install",
-    "iconOriginal": "https://static.wikia.nocookie.net/marathonthegame/images/4/49/Green_Triage_Core.png/revision/latest?cb=20261209084332"
+    "iconSource": "https://marathonthegame.fandom.com/wiki/Fresh_Install"
   },
   {
     "id": "cores-friendlyface",
@@ -892,8 +813,7 @@ window.items = [
     "wiki": "",
     "shell": "Triage",
     "iconShared": true,
-    "iconSource": "https://marathonthegame.fandom.com/wiki/Friendly_Face",
-    "iconOriginal": "https://static.wikia.nocookie.net/marathonthegame/images/3/32/Blue_Triage_Core.png/revision/latest?cb=20261209084252"
+    "iconSource": "https://marathonthegame.fandom.com/wiki/Friendly_Face"
   },
   {
     "id": "cores-ghostprotocol",
@@ -905,8 +825,7 @@ window.items = [
     "wiki": "",
     "shell": "Assassin",
     "iconShared": true,
-    "iconSource": "https://marathonthegame.fandom.com/wiki/Ghost_Protocol",
-    "iconOriginal": "https://static.wikia.nocookie.net/marathonthegame/images/7/77/Green_Assassin_Core.png/revision/latest?cb=20261209084317"
+    "iconSource": "https://marathonthegame.fandom.com/wiki/Ghost_Protocol"
   },
   {
     "id": "cores-glasscannon",
@@ -930,8 +849,7 @@ window.items = [
     "wiki": "",
     "shell": "Thief",
     "iconShared": true,
-    "iconSource": "https://marathonthegame.fandom.com/wiki/Greed_Is_Good",
-    "iconOriginal": "https://static.wikia.nocookie.net/marathonthegame/images/9/9b/Green_Thief_Core.png/revision/latest?cb=20261209084330"
+    "iconSource": "https://marathonthegame.fandom.com/wiki/Greed_Is_Good"
   },
   {
     "id": "cores-guerrilla",
@@ -943,8 +861,7 @@ window.items = [
     "wiki": "",
     "shell": "Assassin",
     "iconShared": true,
-    "iconSource": "https://marathonthegame.fandom.com/wiki/Guerrilla",
-    "iconOriginal": "https://static.wikia.nocookie.net/marathonthegame/images/f/ff/Purple_Assassin_Core.png/revision/latest?cb=20261209084336"
+    "iconSource": "https://marathonthegame.fandom.com/wiki/Guerrilla"
   },
   {
     "id": "cores-heavyordnance",
@@ -956,8 +873,7 @@ window.items = [
     "wiki": "",
     "shell": "Destroyer",
     "iconShared": true,
-    "iconSource": "https://marathonthegame.fandom.com/wiki/Heavy_Ordnance",
-    "iconOriginal": "https://static.wikia.nocookie.net/marathonthegame/images/a/a5/Green_Destroyer_Core.png/revision/latest?cb=20261209084322"
+    "iconSource": "https://marathonthegame.fandom.com/wiki/Heavy_Ordnance"
   },
   {
     "id": "cores-hideout",
@@ -969,8 +885,7 @@ window.items = [
     "wiki": "",
     "shell": "Thief",
     "iconShared": true,
-    "iconSource": "https://marathonthegame.fandom.com/wiki/Hideout",
-    "iconOriginal": "https://static.wikia.nocookie.net/marathonthegame/images/7/76/Purple_Thief_Core.png/revision/latest?cb=20261209084353"
+    "iconSource": "https://marathonthegame.fandom.com/wiki/Hideout"
   },
   {
     "id": "cores-highvoltage",
@@ -982,8 +897,7 @@ window.items = [
     "wiki": "",
     "shell": "Triage",
     "iconShared": true,
-    "iconSource": "https://marathonthegame.fandom.com/wiki/High_Voltage",
-    "iconOriginal": "https://static.wikia.nocookie.net/marathonthegame/images/4/49/Green_Triage_Core.png/revision/latest?cb=20261209084332"
+    "iconSource": "https://marathonthegame.fandom.com/wiki/High_Voltage"
   },
   {
     "id": "cores-highoctanepropellant",
@@ -995,8 +909,7 @@ window.items = [
     "wiki": "",
     "shell": "",
     "iconShared": true,
-    "iconSource": "https://marathonthegame.fandom.com/wiki/High-Octane_Propellant",
-    "iconOriginal": "https://static.wikia.nocookie.net/marathonthegame/images/9/9f/Purple_Vandal_Core.png/revision/latest?cb=20261209084357"
+    "iconSource": "https://marathonthegame.fandom.com/wiki/High-Octane_Propellant"
   },
   {
     "id": "cores-hitandrun",
@@ -1008,8 +921,7 @@ window.items = [
     "wiki": "",
     "shell": "Thief",
     "iconShared": true,
-    "iconSource": "https://marathonthegame.fandom.com/wiki/Hit_And_Run",
-    "iconOriginal": "https://static.wikia.nocookie.net/marathonthegame/images/0/08/Blue_Thief_Core.png/revision/latest?cb=20261209084250"
+    "iconSource": "https://marathonthegame.fandom.com/wiki/Hit_And_Run"
   },
   {
     "id": "cores-hotpursuit",
@@ -1021,8 +933,7 @@ window.items = [
     "wiki": "",
     "shell": "Recon",
     "iconShared": true,
-    "iconSource": "https://marathonthegame.fandom.com/wiki/Hot_Pursuit",
-    "iconOriginal": "https://static.wikia.nocookie.net/marathonthegame/images/b/b8/Green_Recon_Core.png/revision/latest?cb=20261209084323"
+    "iconSource": "https://marathonthegame.fandom.com/wiki/Hot_Pursuit"
   },
   {
     "id": "cores-hunterkiller",
@@ -1034,8 +945,7 @@ window.items = [
     "wiki": "",
     "shell": "Thief",
     "iconShared": true,
-    "iconSource": "https://marathonthegame.fandom.com/wiki/Hunter//Killer",
-    "iconOriginal": "https://static.wikia.nocookie.net/marathonthegame/images/5/5f/Blue_Recon_Core.png/revision/latest?cb=20261209084246"
+    "iconSource": "https://marathonthegame.fandom.com/wiki/Hunter//Killer"
   },
   {
     "id": "cores-hypocriticoath",
@@ -1047,8 +957,7 @@ window.items = [
     "wiki": "",
     "shell": "Triage",
     "iconShared": true,
-    "iconSource": "https://marathonthegame.fandom.com/wiki/Hypocritic_Oath",
-    "iconOriginal": "https://static.wikia.nocookie.net/marathonthegame/images/3/32/Blue_Triage_Core.png/revision/latest?cb=20261209084252"
+    "iconSource": "https://marathonthegame.fandom.com/wiki/Hypocritic_Oath"
   },
   {
     "id": "cores-impactsiphons",
@@ -1060,8 +969,7 @@ window.items = [
     "wiki": "",
     "shell": "Destroyer",
     "iconShared": true,
-    "iconSource": "https://marathonthegame.fandom.com/wiki/Impact_Siphons",
-    "iconOriginal": "https://static.wikia.nocookie.net/marathonthegame/images/c/c0/Gold_Destoryer_Core.png/revision/latest?cb=20261209084302"
+    "iconSource": "https://marathonthegame.fandom.com/wiki/Impact_Siphons"
   },
   {
     "id": "cores-intakevents",
@@ -1073,8 +981,7 @@ window.items = [
     "wiki": "",
     "shell": "Destroyer",
     "iconShared": true,
-    "iconSource": "https://marathonthegame.fandom.com/wiki/Intake_Vents",
-    "iconOriginal": "https://static.wikia.nocookie.net/marathonthegame/images/8/83/Purple_Destroyer_Core.png/revision/latest?cb=20261209084340"
+    "iconSource": "https://marathonthegame.fandom.com/wiki/Intake_Vents"
   },
   {
     "id": "cores-intuition",
@@ -1086,8 +993,7 @@ window.items = [
     "wiki": "",
     "shell": "Recon",
     "iconShared": true,
-    "iconSource": "https://marathonthegame.fandom.com/wiki/Intuition",
-    "iconOriginal": "https://static.wikia.nocookie.net/marathonthegame/images/3/30/Gold_Recon_Core.png/revision/latest?cb=20261209084304"
+    "iconSource": "https://marathonthegame.fandom.com/wiki/Intuition"
   },
   {
     "id": "cores-keeneye",
@@ -1099,8 +1005,7 @@ window.items = [
     "wiki": "",
     "shell": "Thief",
     "iconShared": true,
-    "iconSource": "https://marathonthegame.fandom.com/wiki/Keen_Eye",
-    "iconOriginal": "https://static.wikia.nocookie.net/marathonthegame/images/0/08/Blue_Thief_Core.png/revision/latest?cb=20261209084250"
+    "iconSource": "https://marathonthegame.fandom.com/wiki/Keen_Eye"
   },
   {
     "id": "cores-launchcontrol",
@@ -1112,8 +1017,7 @@ window.items = [
     "wiki": "",
     "shell": "Bishop",
     "iconShared": true,
-    "iconSource": "https://marathonthegame.fandom.com/wiki/Launch_Control",
-    "iconOriginal": "https://static.wikia.nocookie.net/marathonthegame/images/b/b2/Green_Bishop_Core.png/revision/latest?cb=20261209084319"
+    "iconSource": "https://marathonthegame.fandom.com/wiki/Launch_Control"
   },
   {
     "id": "cores-locknload",
@@ -1125,8 +1029,7 @@ window.items = [
     "wiki": "",
     "shell": "Destroyer",
     "iconShared": true,
-    "iconSource": "https://marathonthegame.fandom.com/wiki/Lock_%27N_Load",
-    "iconOriginal": "https://static.wikia.nocookie.net/marathonthegame/images/e/e7/Blue_Destroyer_Core.png/revision/latest?cb=20261209084243"
+    "iconSource": "https://marathonthegame.fandom.com/wiki/Lock_%27N_Load"
   },
   {
     "id": "cores-lowprofile",
@@ -1138,8 +1041,7 @@ window.items = [
     "wiki": "",
     "shell": "Vandal",
     "iconShared": true,
-    "iconSource": "https://marathonthegame.fandom.com/wiki/Low_Profile",
-    "iconOriginal": "https://static.wikia.nocookie.net/marathonthegame/images/1/16/Green_Vandal_Core.png/revision/latest?cb=20261209084334"
+    "iconSource": "https://marathonthegame.fandom.com/wiki/Low_Profile"
   },
   {
     "id": "cores-mechanizedholsters",
@@ -1151,8 +1053,7 @@ window.items = [
     "wiki": "",
     "shell": "Vandal",
     "iconShared": true,
-    "iconSource": "https://marathonthegame.fandom.com/wiki/Mechanized_Holsters",
-    "iconOriginal": "https://static.wikia.nocookie.net/marathonthegame/images/c/c7/Blue_Vandal_Core.png/revision/latest?cb=20261209084255"
+    "iconSource": "https://marathonthegame.fandom.com/wiki/Mechanized_Holsters"
   },
   {
     "id": "cores-microjetefficiencypackage",
@@ -1164,8 +1065,7 @@ window.items = [
     "wiki": "",
     "shell": "Vandal",
     "iconShared": true,
-    "iconSource": "https://marathonthegame.fandom.com/wiki/Microjet_Efficiency_Package",
-    "iconOriginal": "https://static.wikia.nocookie.net/marathonthegame/images/9/91/Gold_Vandal_Core.png/revision/latest?cb=20261209084315"
+    "iconSource": "https://marathonthegame.fandom.com/wiki/Microjet_Efficiency_Package"
   },
   {
     "id": "cores-minussights",
@@ -1177,8 +1077,7 @@ window.items = [
     "wiki": "",
     "shell": "Assassin",
     "iconShared": true,
-    "iconSource": "https://marathonthegame.fandom.com/wiki/Minus_Sights",
-    "iconOriginal": "https://static.wikia.nocookie.net/marathonthegame/images/b/bc/Gold_Assassin_Core.png/revision/latest?cb=20261209084257"
+    "iconSource": "https://marathonthegame.fandom.com/wiki/Minus_Sights"
   },
   {
     "id": "cores-missilebarrage",
@@ -1190,8 +1089,7 @@ window.items = [
     "wiki": "",
     "shell": "Destroyer",
     "iconShared": true,
-    "iconSource": "https://marathonthegame.fandom.com/wiki/Missile_Barrage",
-    "iconOriginal": "https://static.wikia.nocookie.net/marathonthegame/images/e/e7/Blue_Destroyer_Core.png/revision/latest?cb=20261209084243"
+    "iconSource": "https://marathonthegame.fandom.com/wiki/Missile_Barrage"
   },
   {
     "id": "cores-myrmidon",
@@ -1203,8 +1101,7 @@ window.items = [
     "wiki": "",
     "shell": "Destroyer",
     "iconShared": true,
-    "iconSource": "https://marathonthegame.fandom.com/wiki/Myrmidon",
-    "iconOriginal": "https://static.wikia.nocookie.net/marathonthegame/images/e/e7/Blue_Destroyer_Core.png/revision/latest?cb=20261209084243"
+    "iconSource": "https://marathonthegame.fandom.com/wiki/Myrmidon"
   },
   {
     "id": "cores-nogooddeed",
@@ -1216,8 +1113,7 @@ window.items = [
     "wiki": "",
     "shell": "Triage",
     "iconShared": true,
-    "iconSource": "https://marathonthegame.fandom.com/wiki/No_Good_Deed",
-    "iconOriginal": "https://static.wikia.nocookie.net/marathonthegame/images/3/38/Purple_Triage_Core.png/revision/latest?cb=20261209084355"
+    "iconSource": "https://marathonthegame.fandom.com/wiki/No_Good_Deed"
   },
   {
     "id": "cores-onaroll",
@@ -1229,9 +1125,7 @@ window.items = [
     "wiki": "",
     "shell": "",
     "iconShared": true,
-    "iconSource": "https://marathonthegame.fandom.com/wiki/On_A_Roll",
-    "iconHd": "https://static.wikia.nocookie.net/marathonthegame/images/7/7d/Standard_Core_HD.png/revision/latest?cb=20261113191514",
-    "iconOriginal": "https://static.wikia.nocookie.net/marathonthegame/images/4/4c/Standard_Core.png/revision/latest?cb=20261209084359"
+    "iconSource": "https://marathonthegame.fandom.com/wiki/On_A_Roll"
   },
   {
     "id": "cores-onthetrail",
@@ -1243,8 +1137,7 @@ window.items = [
     "wiki": "",
     "shell": "Recon",
     "iconShared": true,
-    "iconSource": "https://marathonthegame.fandom.com/wiki/On_The_Trail",
-    "iconOriginal": "https://static.wikia.nocookie.net/marathonthegame/images/5/5f/Blue_Recon_Core.png/revision/latest?cb=20261209084246"
+    "iconSource": "https://marathonthegame.fandom.com/wiki/On_The_Trail"
   },
   {
     "id": "cores-ounceofprevention",
@@ -1256,8 +1149,7 @@ window.items = [
     "wiki": "",
     "shell": "Triage",
     "iconShared": true,
-    "iconSource": "https://marathonthegame.fandom.com/wiki/Ounce_Of_Prevention",
-    "iconOriginal": "https://static.wikia.nocookie.net/marathonthegame/images/4/49/Green_Triage_Core.png/revision/latest?cb=20261209084332"
+    "iconSource": "https://marathonthegame.fandom.com/wiki/Ounce_Of_Prevention"
   },
   {
     "id": "cores-outofdodge",
@@ -1269,8 +1161,7 @@ window.items = [
     "wiki": "",
     "shell": "Vandal",
     "iconShared": true,
-    "iconSource": "https://marathonthegame.fandom.com/wiki/Out_of_Dodge",
-    "iconOriginal": "https://static.wikia.nocookie.net/marathonthegame/images/1/16/Green_Vandal_Core.png/revision/latest?cb=20261209084334"
+    "iconSource": "https://marathonthegame.fandom.com/wiki/Out_of_Dodge"
   },
   {
     "id": "cores-partnerincrime",
@@ -1282,8 +1173,7 @@ window.items = [
     "wiki": "",
     "shell": "Thief",
     "iconShared": true,
-    "iconSource": "https://marathonthegame.fandom.com/wiki/Partner_In_Crime",
-    "iconOriginal": "https://static.wikia.nocookie.net/marathonthegame/images/7/7a/Gold_Thief_Core.png/revision/latest?cb=20261209084310"
+    "iconSource": "https://marathonthegame.fandom.com/wiki/Partner_In_Crime"
   },
   {
     "id": "cores-patience",
@@ -1295,8 +1185,7 @@ window.items = [
     "wiki": "",
     "shell": "Assassin",
     "iconShared": true,
-    "iconSource": "https://marathonthegame.fandom.com/wiki/Patience",
-    "iconOriginal": "https://static.wikia.nocookie.net/marathonthegame/images/c/c7/Blue_Assassin_Core.png/revision/latest?cb=20261209084239"
+    "iconSource": "https://marathonthegame.fandom.com/wiki/Patience"
   },
   {
     "id": "cores-phantomstrike",
@@ -1320,8 +1209,7 @@ window.items = [
     "wiki": "",
     "shell": "",
     "iconShared": true,
-    "iconSource": "https://marathonthegame.fandom.com/wiki/Predator",
-    "iconOriginal": "https://static.wikia.nocookie.net/marathonthegame/images/5/5f/Blue_Recon_Core.png/revision/latest?cb=20261209084246"
+    "iconSource": "https://marathonthegame.fandom.com/wiki/Predator"
   },
   {
     "id": "cores-premiumpackage",
@@ -1333,8 +1221,7 @@ window.items = [
     "wiki": "",
     "shell": "Thief",
     "iconShared": true,
-    "iconSource": "https://marathonthegame.fandom.com/wiki/Premium_Package",
-    "iconOriginal": "https://static.wikia.nocookie.net/marathonthegame/images/0/08/Blue_Thief_Core.png/revision/latest?cb=20261209084250"
+    "iconSource": "https://marathonthegame.fandom.com/wiki/Premium_Package"
   },
   {
     "id": "cores-pulseamplifier",
@@ -1346,8 +1233,7 @@ window.items = [
     "wiki": "",
     "shell": "Recon",
     "iconShared": true,
-    "iconSource": "https://marathonthegame.fandom.com/wiki/Pulse_Amplifier",
-    "iconOriginal": "https://static.wikia.nocookie.net/marathonthegame/images/9/9c/Purple_Recon_Core.png/revision/latest?cb=20261209084343"
+    "iconSource": "https://marathonthegame.fandom.com/wiki/Pulse_Amplifier"
   },
   {
     "id": "cores-restorativeoverflow",
@@ -1359,9 +1245,7 @@ window.items = [
     "wiki": "",
     "shell": "",
     "iconShared": true,
-    "iconSource": "https://marathonthegame.fandom.com/wiki/Restorative_Overflow",
-    "iconHd": "https://static.wikia.nocookie.net/marathonthegame/images/7/7d/Standard_Core_HD.png/revision/latest?cb=20261113191514",
-    "iconOriginal": "https://static.wikia.nocookie.net/marathonthegame/images/4/4c/Standard_Core.png/revision/latest?cb=20261209084359"
+    "iconSource": "https://marathonthegame.fandom.com/wiki/Restorative_Overflow"
   },
   {
     "id": "cores-reversal",
@@ -1373,8 +1257,7 @@ window.items = [
     "wiki": "",
     "shell": "",
     "iconShared": true,
-    "iconSource": "https://marathonthegame.fandom.com/wiki/Cores",
-    "iconOriginal": "https://static.wikia.nocookie.net/marathonthegame/images/b/bc/Gold_Assassin_Core.png/revision/latest?cb=20261209084257"
+    "iconSource": "https://marathonthegame.fandom.com/wiki/Cores"
   },
   {
     "id": "cores-safelanding",
@@ -1398,8 +1281,7 @@ window.items = [
     "wiki": "",
     "shell": "Assassin",
     "iconShared": true,
-    "iconSource": "https://marathonthegame.fandom.com/wiki/Safe_Landings",
-    "iconOriginal": "https://static.wikia.nocookie.net/marathonthegame/images/c/c7/Blue_Assassin_Core.png/revision/latest?cb=20261209084239"
+    "iconSource": "https://marathonthegame.fandom.com/wiki/Safe_Landings"
   },
   {
     "id": "cores-samaritan",
@@ -1411,8 +1293,7 @@ window.items = [
     "wiki": "",
     "shell": "Triage",
     "iconShared": true,
-    "iconSource": "https://marathonthegame.fandom.com/wiki/Samaritan",
-    "iconOriginal": "https://static.wikia.nocookie.net/marathonthegame/images/9/99/Gold_Triage_Core.png/revision/latest?cb=20261209084313"
+    "iconSource": "https://marathonthegame.fandom.com/wiki/Samaritan"
   },
   {
     "id": "cores-securityexploit",
@@ -1424,8 +1305,7 @@ window.items = [
     "wiki": "",
     "shell": "Bishop",
     "iconShared": true,
-    "iconSource": "https://marathonthegame.fandom.com/wiki/Cores",
-    "iconOriginal": "https://static.wikia.nocookie.net/marathonthegame/images/7/72/Gold_Bishop_Core.png/revision/latest?cb=20261209084300"
+    "iconSource": "https://marathonthegame.fandom.com/wiki/Cores"
   },
   {
     "id": "cores-shadowstrike",
@@ -1437,8 +1317,7 @@ window.items = [
     "wiki": "",
     "shell": "Assassin",
     "iconShared": true,
-    "iconSource": "https://marathonthegame.fandom.com/wiki/Shadow_Strike",
-    "iconOriginal": "https://static.wikia.nocookie.net/marathonthegame/images/b/bc/Gold_Assassin_Core.png/revision/latest?cb=20261209084257"
+    "iconSource": "https://marathonthegame.fandom.com/wiki/Shadow_Strike"
   },
   {
     "id": "cores-silentkiller",
@@ -1450,8 +1329,7 @@ window.items = [
     "wiki": "",
     "shell": "Assassin",
     "iconShared": true,
-    "iconSource": "https://marathonthegame.fandom.com/wiki/Silent_Killer",
-    "iconOriginal": "https://static.wikia.nocookie.net/marathonthegame/images/b/bc/Gold_Assassin_Core.png/revision/latest?cb=20261209084257"
+    "iconSource": "https://marathonthegame.fandom.com/wiki/Silent_Killer"
   },
   {
     "id": "cores-staticcasket",
@@ -1463,9 +1341,7 @@ window.items = [
     "wiki": "",
     "shell": "",
     "iconShared": true,
-    "iconSource": "https://marathonthegame.fandom.com/wiki/Static_Casket",
-    "iconHd": "https://static.wikia.nocookie.net/marathonthegame/images/7/7d/Standard_Core_HD.png/revision/latest?cb=20261113191514",
-    "iconOriginal": "https://static.wikia.nocookie.net/marathonthegame/images/4/4c/Standard_Core.png/revision/latest?cb=20261209084359"
+    "iconSource": "https://marathonthegame.fandom.com/wiki/Static_Casket"
   },
   {
     "id": "cores-tag",
@@ -1477,8 +1353,7 @@ window.items = [
     "wiki": "",
     "shell": "Vandal",
     "iconShared": true,
-    "iconSource": "https://marathonthegame.fandom.com/wiki/Tag!",
-    "iconOriginal": "https://static.wikia.nocookie.net/marathonthegame/images/1/16/Green_Vandal_Core.png/revision/latest?cb=20261209084334"
+    "iconSource": "https://marathonthegame.fandom.com/wiki/Tag!"
   },
   {
     "id": "cores-thebigscore",
@@ -1514,8 +1389,7 @@ window.items = [
     "wiki": "",
     "shell": "Bishop",
     "iconShared": true,
-    "iconSource": "https://marathonthegame.fandom.com/wiki/Vanishing_Act",
-    "iconOriginal": "https://static.wikia.nocookie.net/marathonthegame/images/6/61/Blue_Bishop_Core.png/revision/latest?cb=20261209084241"
+    "iconSource": "https://marathonthegame.fandom.com/wiki/Vanishing_Act"
   },
   {
     "id": "cores-wellnessbeacon",
@@ -1527,8 +1401,7 @@ window.items = [
     "wiki": "",
     "shell": "",
     "iconShared": true,
-    "iconSource": "https://marathonthegame.fandom.com/wiki/Wellness_Beacon",
-    "iconOriginal": "https://static.wikia.nocookie.net/marathonthegame/images/c/c2/Blue_Sentinel_Core.png/revision/latest?cb=20261209084248"
+    "iconSource": "https://marathonthegame.fandom.com/wiki/Wellness_Beacon"
   },
   {
     "id": "implants-backinaction",

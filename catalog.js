@@ -35,14 +35,15 @@
     image.alt = lazy ? "" : item.name;
     image.decoding = "async";
     if (lazy) image.loading = "lazy";
-    box.append(image);
-    window.loadItemArtwork(image, {
-      fallback: item.image,
-      original: item.imageOriginal,
-      hd: item.imageHd,
-      width: lazy ? 384 : 720,
-      onUnavailable: () => { box.textContent = "Image unavailable"; }
+    image.addEventListener("error", () => {
+      if (item.cutoutImage && image.getAttribute("src") === item.cutoutImage) {
+        image.src = item.image;
+      } else {
+        box.textContent = "Image unavailable";
+      }
     });
+    image.src = item.cutoutImage || item.image;
+    box.append(image);
     return box;
   }
 

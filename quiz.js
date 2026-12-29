@@ -60,21 +60,17 @@ function next(allowEarly = false, focus = false) {
   const artwork = el("div", "", prompt, "artwork");
   const img = el("img", "", artwork);
   img.alt = card.iconShared ? "Shared " + card.kind.toLowerCase() + " artwork" : card.name + " item icon";
+  img.onerror = () => {
+    img.remove();
+    artwork.replaceChildren();
+    el("span", "Image unavailable", artwork, "art-note");
+  };
   if (card.kind === "Implants" && !card.iconShared && card.icon.includes("/marathonthegame/images/")) {
     img.onload = () => {
       if (img.naturalWidth / img.naturalHeight >= 1.65) artwork.classList.add("implant-emblem");
     };
   }
-  window.loadItemArtwork(img, {
-    fallback: card.icon,
-    original: card.iconOriginal,
-    hd: card.iconHd,
-    width: 448,
-    onUnavailable: () => {
-      artwork.replaceChildren();
-      el("span", "Image unavailable", artwork, "art-note");
-    }
-  });
+  img.src = card.icon;
   if (card.iconShared) el("span", "Shared art", artwork, "art-note");
   const cue = el("div","",prompt);
   el("div", card.kind, cue, "tag");

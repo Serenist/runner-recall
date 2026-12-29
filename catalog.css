@@ -31,7 +31,7 @@ button:hover:not(:disabled){box-shadow:0 0 18px var(--glow)}
 .item-card:hover:not(:disabled),.item-card:focus-visible{transform:translateY(-3px);border-color:var(--rarity,var(--acid))}
 .item-art{height:94px;display:grid;place-items:center;background:radial-gradient(ellipse at center,#324737,#131d16 74%);border-radius:5px;overflow:hidden;color:var(--muted);font:700 .75rem system-ui}
 .item-art img{width:100%;height:100%;min-height:0;object-fit:contain;display:block;padding:7px;transition:transform .22s ease-out}
-.item-card:hover img{transform:scale(1.08)}
+
 .item-title{font-size:1.04rem;line-height:1.25;overflow-wrap:anywhere}
 .item-meta{display:flex;flex-wrap:wrap;gap:5px 9px;font-size:.83rem;color:var(--muted)}
 .rarity{color:var(--rarity,var(--muted))}
@@ -69,3 +69,22 @@ dialog::backdrop{background:#080c09d8;backdrop-filter:blur(5px)}
 #quiz .implant-emblem img{object-fit:cover;object-position:center;padding:0}
 
 .site-disclaimer{text-align:center;border-top:1px solid var(--line);padding:16px 24px 24px}
+
+/* Keep the tile and its labels still while its artwork moves in place. */
+.item-art,.detail-top .item-art,#quiz .prompt img{background:none}
+#quiz .prompt img{border-color:transparent}
+.item-card:hover:not(:disabled),.item-card:focus-visible{transform:none}
+@media (hover:hover) and (pointer:fine){
+  body{cursor:url("runner-cursor.svg") 3 2,default}
+  a,button:not(:disabled),summary,select{cursor:url("runner-cursor.svg") 3 2,pointer}
+}
+@media (hover:hover) and (pointer:fine) and (prefers-reduced-motion:no-preference){
+  .item-card:hover .item-art img,
+  #item-art:hover img,
+  #quiz .artwork:hover img{animation:item-examine 2.7s ease-in-out infinite}
+}
+@keyframes item-examine{
+  0%,100%{transform:perspective(500px) translateY(0) rotateY(0) rotateZ(0) scale(1)}
+  24%{transform:perspective(500px) translateY(-4px) rotateY(-19deg) rotateZ(-2deg) scale(1.05)}
+  68%{transform:perspective(500px) translateY(-2px) rotateY(16deg) rotateZ(1deg) scale(1.04)}
+}
