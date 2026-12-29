@@ -15,8 +15,8 @@
     img.src = preferred;
   };
 
-  // Center the visible object using the same crop in the grid and the hover texture.
-  window.itemFraming = (img, w, h) => {
+  // Center the visible object before applying the hover transform.
+  const itemFraming = (img, w, h) => {
     if (!img.dataset.outline?.includes("_HD.png")) return {zoom:1, dx:0, dy:0};
     const coords = shape(img).match(/\d+/g).map(Number);
     const xs=coords.filter((_,i)=>!(i%2)), ys=coords.filter((_,i)=>i%2);
@@ -40,7 +40,7 @@
     const scale = fitScale((img.offsetWidth-2*inset)/img.naturalWidth,
       (img.offsetHeight-2*inset)/img.naturalHeight);
     const w=img.naturalWidth*scale, h=img.naturalHeight*scale;
-    const {zoom,dx,dy} = window.itemFraming(img,w,h);
+    const {zoom,dx,dy} = itemFraming(img,w,h);
     img.style.scale = zoom;
     img.style.translate = dx+"px "+dy+"px";
     let n=0;
