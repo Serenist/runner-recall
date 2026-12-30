@@ -104,7 +104,8 @@
       img.src = isCore ? "core-icons.png" : "salvage-icons.png";
       return;
     }
-    const render = window.itemRenders?.[original];
+    // Backpack variants deliberately share the same in-game camera angle.
+    const render = img.dataset.kind === "Backpacks" ? null : window.itemRenders?.[original];
     const native = original.replace(/\/scale-to-width-down\/(?:[56]\d|12[68])(?=\?|$)/, "");
     const preferred = render || native;
     img.dataset.outline = render || original;
@@ -120,6 +121,10 @@
 
   // Center the visible object before applying the hover transform.
   const itemFraming = (img, w, h) => {
+    if (img.dataset.kind === "Backpacks") {
+      const sneak = img.dataset.name.includes("Sneak");
+      return {zoom:sneak ? 1.24 : 1.16, dx:0, dy:-h*(sneak ? .065 : .017)};
+    }
     if (img.dataset.kind === "Cores") return {zoom:1.28, dx:0, dy:-h*.075};
     if (!img.dataset.outline?.includes("_HD.png")) return {zoom:1, dx:0, dy:0};
     const coords = shape(img).match(/\d+/g).map(Number);

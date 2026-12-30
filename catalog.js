@@ -174,7 +174,7 @@
     status.textContent = "Loading item database…";
     results.replaceChildren();
     try {
-      const response = await fetch("catalog.json?v=shells-1");
+      const response = await fetch("catalog.json?v=packs-1");
       if (!response.ok) throw new Error("Catalog request failed");
       items = (await response.json()).map(item => ({
         ...item,
