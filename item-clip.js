@@ -104,7 +104,7 @@
       img.src = isCore ? "core-icons.png" : "salvage-icons.png";
       return;
     }
-    // Backpack variants deliberately share the same in-game camera angle.
+    // Use each capacityâ€™s own vault image, including its antenna count and Pack+ markings.
     const render = img.dataset.kind === "Backpacks" ? null : window.itemRenders?.[original];
     const native = original.replace(/\/scale-to-width-down\/(?:[56]\d|12[68])(?=\?|$)/, "");
     const preferred = render || native;
@@ -121,17 +121,14 @@
 
   // Center the visible object before applying the hover transform.
   const itemFraming = (img, w, h) => {
-    if (img.dataset.kind === "Backpacks") {
-      const sneak = img.dataset.name.includes("Sneak");
-      return {zoom:sneak ? 1.24 : 1.16, dx:0, dy:-h*(sneak ? .065 : .017)};
-    }
+    const pack = img.dataset.kind === "Backpacks";
     if (img.dataset.kind === "Cores") return {zoom:1.28, dx:0, dy:-h*.075};
-    if (!img.dataset.outline?.includes("_HD.png")) return {zoom:1, dx:0, dy:0};
+    if (!pack && !img.dataset.outline?.includes("_HD.png")) return {zoom:1, dx:0, dy:0};
     const coords = shape(img).match(/\d+/g).map(Number);
     const xs=coords.filter((_,i)=>!(i%2)), ys=coords.filter((_,i)=>i%2);
     const l=Math.min(...xs)/1000, r=Math.max(...xs)/1000;
     const t=Math.min(...ys)/1000, b=Math.max(...ys)/1000;
-    const zoom = Math.min(3, img.offsetHeight*.73/((b-t)*h), img.offsetWidth*.79/((r-l)*w));
+    const zoom = Math.min(3, img.offsetHeight*(pack ? .78 : .73)/((b-t)*h), img.offsetWidth*.79/((r-l)*w));
     return {zoom, dx:zoom*w*(1-l-r)/2, dy:zoom*h*(1-t-b)/2};
   };
   const observer = new ResizeObserver(entries => {
